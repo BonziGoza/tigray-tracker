@@ -5936,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 28 Nov 2026 19:36:10 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T10:28:17.100541+00:00"
  },
  {
   "title": "Fighting intensifies between Ethiopian federal forces and Tigrayan troops - Qatar Tribune",
@@ -5947,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 29 Nov 2026 04:31:46 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T10:28:17.100541+00:00"
  },
  {
   "title": "Danakil Depression: Ethiopia’s Hottest Place on Earth - ListeList",
@@ -5958,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 29 Nov 2026 01:24:58 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T10:28:17.100541+00:00"
  },
  {
   "title": "Abiy says Ethiopia will not invade Eritrea, seeks Red Sea access through dialogue - The Eastleigh Voice",
@@ -5969,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 27 Nov 2026 12:31:50 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T10:28:17.100541+00:00"
  },
  {
   "title": "Eritrea Accuses Ethiopia of Backing Opposition Groups - Wisevoter",
@@ -5980,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 29 Nov 2026 07:54:09 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T10:28:17.100541+00:00"
  },
  {
   "title": "'Destruction Will Fall Upon Eritrea': Abiy Hardens Ethiopia's Red Sea Access Push | Firstpost Africa - Firstpost",
@@ -5991,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 27 Nov 2026 15:59:27 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T10:28:17.100541+00:00"
  }
 ]
