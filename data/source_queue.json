@@ -5912,7 +5912,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 29 Nov 2026 06:38:02 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T19:16:25.198481+00:00"
  },
  {
   "title": "Abiy reviews Ethiopia’s Tigray trustee administration after 45 days - DNE Africa",
@@ -5923,7 +5924,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 29 Nov 2026 14:03:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T19:16:25.198481+00:00"
  },
  {
   "title": "Fighting intensifies between Ethiopian forces, TPLF rebels - TRT Afrika",
@@ -5934,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 29 Nov 2026 12:02:22 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T19:16:25.198481+00:00"
  },
  {
   "title": "Fano Spokesman Says His Movement Would Answer Talks Led by International Bodies, Calling Abiy Ahmed’s Peace Appeal a Call to Surrender - Zegabi",
@@ -5945,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 28 Nov 2026 19:40:20 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T19:16:25.198481+00:00"
  },
  {
   "title": "Eritrea accuses Ethiopia of using maritime diplomacy to ‘camouflage its irredentist ambitions’ - The Eastleigh Voice",
@@ -5956,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 28 Nov 2026 18:33:13 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T19:16:25.198481+00:00"
  },
  {
   "title": "Ethiopia Sudan peace call: AU chief says any talks must be led by Sudanese - Mereja",
@@ -5967,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 28 Nov 2026 17:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T19:16:25.198481+00:00"
  },
  {
   "title": "Ethiopia - Healthcare, Nutrition, Poverty - Britannica",
@@ -5978,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 28 Nov 2026 08:00:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T19:16:25.198481+00:00"
  },
  {
   "title": "Amhara war talks: Fano movement says it will negotiate only under international mediators - Mereja",
@@ -5989,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 29 Nov 2026 05:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T19:16:25.198481+00:00"
  }
 ]
