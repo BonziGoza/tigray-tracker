@@ -5936,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 28 Nov 2026 09:32:35 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T01:19:36.724503+00:00"
  },
  {
   "title": "Tigray Peace Force disarmament: fighters told to report to rehabilitation centers next week, Wazema says - Mereja",
@@ -5947,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 28 Nov 2026 23:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T01:19:36.724503+00:00"
  },
  {
   "title": "Tigray fighting flares near Eritrean border as Ethiopia-Eritrea tensions mount - Türkiye Today",
@@ -5958,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 28 Nov 2026 13:56:22 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T01:19:36.724503+00:00"
  },
  {
   "title": "Ethiopia and Eritrea at a Crossroads: Assab, National Interests, Strategic Choices, and Pathways to Peace - Borkena",
@@ -5969,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 28 Nov 2026 22:29:02 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T01:19:36.724503+00:00"
  },
  {
   "title": "Eritrea accuses Ethiopia of using maritime diplomacy to ‘camouflage its irredentist ambitions’ - The Eastleigh Voice",
@@ -5980,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 28 Nov 2026 18:33:13 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T01:19:36.724503+00:00"
  },
  {
   "title": "Eritrea tells UN agencies Ethiopia plans war to take its coast up to Dahlak - Mereja",
@@ -5991,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 28 Nov 2026 19:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-29T01:19:36.724503+00:00"
  }
 ]
