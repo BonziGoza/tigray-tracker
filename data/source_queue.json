@@ -5900,7 +5900,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 30 Nov 2026 07:52:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-30T11:39:35.774294+00:00"
  },
  {
   "title": "Ethiopia’s Army Takes Gual Gemhalo Near Badme, ACLED Says, as Fears of an Ethiopia–Eritrea War Grow - Envanter Medya",
@@ -5911,7 +5912,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 30 Nov 2026 01:51:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-30T11:39:35.774294+00:00"
  },
  {
   "title": "Daily_Brief: #China says #Ethiopia’s Luban Workshop has trained nearly 1,000 students in Industry 4.0 skills - Addis Standard",
@@ -5922,7 +5924,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 30 Nov 2026 08:18:36 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-30T11:39:35.774294+00:00"
  },
  {
   "title": "Sudan Files Drone Complaint Against Ethiopia at UN and African Union - Military Africa",
@@ -5933,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 30 Nov 2026 06:51:39 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-30T11:39:35.774294+00:00"
  },
  {
   "title": "Ethiopia Builds Air Force Befitting Modern Era, Says Field Marshal Birhanu Jula - ENA English",
@@ -5944,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 30 Nov 2026 09:08:04 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-30T11:39:35.774294+00:00"
  },
  {
   "title": "Daily_Brief: #Sudan’s Burhan accuses #Ethiopia, #Chad, #Libya, #South_Sudan of facilitating RSF attacks - Addis Standard",
@@ -5955,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 30 Nov 2026 05:46:30 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-30T11:39:35.774294+00:00"
  },
  {
   "title": "Egypt claims Somalia offered Ethiopia Indian Ocean port access in GERD mediation bid, rejected by Addis Abeba - Addis Standard",
@@ -5966,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 30 Nov 2026 09:30:33 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-30T11:39:35.774294+00:00"
  },
  {
   "title": "The Expertise Exists, the Money Does Not: Why local organizations must lead Tigray's humanitarian response - Addis Standard",
@@ -5977,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 30 Nov 2026 11:03:42 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-30T11:39:35.774294+00:00"
  },
  {
   "title": "Ethiopia rejects Somalia’s port offer in Nile mediation bid - Somali Guardian",
@@ -5988,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 30 Nov 2026 10:00:41 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-11-30T11:39:35.774294+00:00"
  }
 ]
