@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-01T02:11:19.563498+00:00",
+  "generated_at": "2026-12-01T19:22:14.710104+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 468,
+    "recent_event_records": 486,
     "regions_with_located_evidence": 8,
     "control_change_records": 4,
     "contested_or_early_records": 0,
-    "reported_records": 468,
+    "reported_records": 486,
     "duplicate_records_ignored": 57,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
     {
       "name": "Continued localized conflict and shifting control",
-      "weight": 41,
+      "weight": 42,
       "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "name": "Relative stabilization or a temporary pause",
-      "weight": 14,
+      "weight": 13,
       "rationale": "A pause remains plausible, but recent reports alone cannot establish a durable ceasefire or political settlement."
     }
   ],
@@ -78,14 +78,48 @@
       ]
     },
     {
-      "region": "Central Tigray",
-      "risk_index": 19,
+      "region": "Amhara",
+      "risk_index": 24,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 15,
-      "weighted_signal": 0.8,
+      "event_count": 2,
+      "weighted_signal": 0.59,
       "control_change_signal": 0,
-      "explanation": "15 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "2 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-01",
+          "title": "#Video_News :-Su-27 fighter jet among military equipment damaged in weekend drone strike on Ethiopia’s Bahir Dar air base watch - Facebook",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Facebook",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUFNTT1Y0dGhLVVZBWGpOSUF6eV9XamE0RFFoUnBjQlpMbTh3QXpjV2NlZU1faG5Bd2FkUk9STmE0b0RkRkhtTEM1b3JHS1JxMzQwZFdoUEN4VEF3WTN2Yk5WaVF6WjFUMVMtWDZRcUs5U3FHQU0tN00yTXd0dHBTOFR1X1Y3S3dKVjluMGFWTEVIMVlaMldqOUE5a3pMblZBU0hYbzlRWDJmN0Z3X3dSam9jSWJpT05BM0w3NEdldmRhTVhjbTZxZC13NmVqbHUxMVNrVFQ3SjJ2Vm5tMkpuSQ?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Ethiopia: Fano militias claim responsibility for downing federal military aircraft at Bahir Dar base - Agenzia Nova",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Agenzia Nova",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTUxKc0VyV2RBX1VjVU50SHZPWnI2U0xSbS1ONzlwZ0RMRVVveGZ2MU5SNkRnZmgwWHF0MHlFWThfUDdsMXVnV3JOWnZIMXg0aFVpanJTTE1mU3J1d3lLV05pZk1SeVB3aF9CNFQxU0MxQl94LWxuRkxXLVgtY2NqSl9jZXpnaV9RMmdxYmpJbkNEdGFTNFM2a0dNWFZCRF9BMUJZbUlPaUo5NzZTYTdQd1VveFZtR1FKbnJKSmJCcndCTkxiRWpsTEw5emRNeU0x?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Central Tigray",
+      "risk_index": 21,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 16,
+      "weighted_signal": 1.0,
+      "control_change_signal": 0,
+      "explanation": "16 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-01",
@@ -99,6 +133,17 @@
           ]
         },
         {
+          "date": "2026-12-01",
+          "title": "In shadow of war, thousands gather in Ethiopia’s Axum for major Orthodox festival - Africanews",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Africanews",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZGJDYVgtQzlwOV9LVGg4eE1BZVVqZVlWdTR6YW9TNlE5UWJWWTRNU1lIU1h0aVNsc0JYcm1sckl2NmRmXzlaNS14S0l0cEFURFpTcDRzVERNUjNtWTJraXNxSlAzcnBkTHl5Mmk1YkVwUkVya2YzVVFWejVrOWpvQ2FjdHJUTkdqYkRKaUsxSi1LY3VSWXN3Z2x0ZEVXZDNUQzBkOW02RlVJU01jNm9aN1VCR3c2dDd3WGNmd2hBd9IBvwFBVV95cUxQZGJDYVgtQzlwOV9LVGg4eE1BZVVqZVlWdTR6YW9TNlE5UWJWWTRNU1lIU1h0aVNsc0JYcm1sckl2NmRmXzlaNS14S0l0cEFURFpTcDRzVERNUjNtWTJraXNxSlAzcnBkTHl5Mmk1YkVwUkVya2YzVVFWejVrOWpvQ2FjdHJUTkdqYkRKaUsxSi1LY3VSWXN3Z2x0ZEVXZDNUQzBkOW02RlVJU01jNm9aN1VCR3c2dDd3WGNmd2hBdw?oc=5"
+            }
+          ]
+        },
+        {
           "date": "2026-11-25",
           "title": "Leaked Intelligence: Eritrean-Sudanese Coordination of Drone Attacks on Ethiopia's Mekelle & Assosa - horn review",
           "grade": "REPORTED",
@@ -106,17 +151,6 @@
             {
               "outlet": "horn review",
               "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkw1Ry1UT0tuRmxHZE9yUDJDLWdQUFhJRXNQNEV0LXhvVS1SeVhnT1l6UjRCRDRUbWl0MktkbGJYVktWb3dSUnRldVlwRmZVLVFvd2dhb3p1dFhzVmtfR1FRRHp0WVR0SHplRUxHLUlGcmwtYzNyRzZZY2Q0OENxZWFMUEdVLXkzVkdWenNZVTlsUm15UW1icGx1T0szbW5DYkhqdThBdkpwam9TclBHRFNoUEk5SzUtWm1HdlozM1FZZjZEcUNrMnF3?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-26",
-          "title": "Abiy Warns Ethiopia’s Adversaries: ‘Adwa Will Be Repeated, Do Not Test Us’ - ChimpReports",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "ChimpReports",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLS1xSllGUG9DYndycDgxMUFzbUxjZ0FObzQ5RENiYXh2UkRiLXg5Zm1VYWJiRDUwdGl4ckhWUmRYeWZDZG5lckhnQks0YUNCMzVfUlNhNS1jT1UyZVVhY3hfby1HU205cm1adC1yWVNzd0RBeTJRNzVzbDBwOEc0cGZpcUFXQzF5dVJ6amFPdnJoSDZlZTBObWw4VQ?oc=5"
             }
           ]
         }
@@ -252,29 +286,6 @@
             {
               "outlet": "U.S. Embassy in Ethiopia (.gov)",
               "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZVF3Smo3ZHgzQjRMVllQNTM3REpFelphUVNGeXctbzlPU2d3ZXduVnNSZkpTTTcyRWR2TVdaQjl3cl9udGgxUk5KZkp4Z1dvOE9ROHNUVVJKei1zMG5OeGxKVVZ2LVY2UkotelcyV0E4UUpZcWI0bGVzdWN3VTcyeGRKZVhsZy1JSVZQakY3d0tYdDk1?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Amhara",
-      "risk_index": 2,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 1,
-      "weighted_signal": 0.15,
-      "control_change_signal": 0,
-      "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-01",
-          "title": "Ethiopia: Fano militias claim responsibility for downing federal military aircraft at Bahir Dar base - Agenzia Nova",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Agenzia Nova",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTUxKc0VyV2RBX1VjVU50SHZPWnI2U0xSbS1ONzlwZ0RMRVVveGZ2MU5SNkRnZmgwWHF0MHlFWThfUDdsMXVnV3JOWnZIMXg0aFVpanJTTE1mU3J1d3lLV05pZk1SeVB3aF9CNFQxU0MxQl94LWxuRkxXLVgtY2NqSl9jZXpnaV9RMmdxYmpJbkNEdGFTNFM2a0dNWFZCRF9BMUJZbUlPaUo5NzZTYTdQd1VveFZtR1FKbnJKSmJCcndCTkxiRWpsTEw5emRNeU0x?oc=5"
             }
           ]
         }
