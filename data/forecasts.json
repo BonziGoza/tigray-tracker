@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T11:39:35.949946+00:00",
+  "generated_at": "2026-12-01T02:11:19.563498+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 471,
+    "recent_event_records": 468,
     "regions_with_located_evidence": 8,
     "control_change_records": 4,
     "contested_or_early_records": 0,
-    "reported_records": 471,
-    "duplicate_records_ignored": 56,
+    "reported_records": 468,
+    "duplicate_records_ignored": 57,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
@@ -22,23 +22,23 @@
     },
     {
       "name": "Wider cross-border escalation",
-      "weight": 46,
+      "weight": 45,
       "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
     },
     {
       "name": "Relative stabilization or a temporary pause",
-      "weight": 13,
+      "weight": 14,
       "rationale": "A pause remains plausible, but recent reports alone cannot establish a durable ceasefire or political settlement."
     }
   ],
   "regions": [
     {
       "region": "Southern Tigray",
-      "risk_index": 33,
+      "risk_index": 28,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.71,
+      "weighted_signal": 0.6,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -79,14 +79,25 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 18,
+      "risk_index": 19,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 14,
-      "weighted_signal": 0.65,
+      "event_count": 15,
+      "weighted_signal": 0.8,
       "control_change_signal": 0,
-      "explanation": "14 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "15 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
+        {
+          "date": "2026-12-01",
+          "title": "Axum’s Hidar Tsion Celebration Brings Heritage Preservation, Peace and Economic Recovery into Focus in Ethiopia’s Tigray Region - Fana Media Corporation S.C",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Fana Media Corporation S.C",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOV9nSTlqUWtDZU85NU55MWZrVUpVbWgwZU1mLTVBVmMzSVhBRnZqZUdIN0VjU2hXbVBKaENhZDBWbjNSekRuMEJqZ2VqVklXbUdsRkZlQTJ3Tk15OVFYTGUxWHQzcWVrZHFCbXZzb1VKSWNJZ2xjdWk4di0wWHZZUVE4ZGQxV1QtWW5nUHlRN3IyM2R5c3JxSzk4TmJ6NXhWUzJENXhwaHg5Q1h1WkRwaWJ4V2J6S0xMRFN1UDRnTm1xeEptTXJ3VGFaQy1nLTJpNm1fRVJDNEpxaFlWNmJxU2ZWRzFYVTJ4cVB6dQ?oc=5"
+            }
+          ]
+        },
         {
           "date": "2026-11-25",
           "title": "Leaked Intelligence: Eritrean-Sudanese Coordination of Drone Attacks on Ethiopia's Mekelle & Assosa - horn review",
@@ -108,27 +119,16 @@
               "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLS1xSllGUG9DYndycDgxMUFzbUxjZ0FObzQ5RENiYXh2UkRiLXg5Zm1VYWJiRDUwdGl4ckhWUmRYeWZDZG5lckhnQks0YUNCMzVfUlNhNS1jT1UyZVVhY3hfby1HU205cm1adC1yWVNzd0RBeTJRNzVzbDBwOEc0cGZpcUFXQzF5dVJ6amFPdnJoSDZlZTBObWw4VQ?oc=5"
             }
           ]
-        },
-        {
-          "date": "2026-11-24",
-          "title": "Ver Mekelle 70 Enderta vs. Addis Ketema Online en Vivo | DAZN US - DAZN",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "DAZN",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmRra0NCdWZZTFgyWjFIMGdSZlpPNEJ0TmREVDFBVGpjeklDb1JsMEVUbWMySTJRMWRpZmhlVVBfbGZiYzV5ZzRYVE5TX2FGTm9EaFRuVWh3QTdKZmM1NXJYYnNpdVRvLWh6enJzQXNBZ0V4c0JBWEZYZlJkR3BXaFg4djJ4VkJNeUFnYw?oc=5"
-            }
-          ]
         }
       ]
     },
     {
       "region": "Northwestern Tigray",
-      "risk_index": 12,
+      "risk_index": 10,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 3,
-      "weighted_signal": 0.27,
+      "weighted_signal": 0.22,
       "control_change_signal": 0,
       "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -168,14 +168,59 @@
       ]
     },
     {
-      "region": "Addis Ababa",
-      "risk_index": 5,
+      "region": "Eritrea",
+      "risk_index": 7,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 6,
-      "weighted_signal": 0.19,
+      "event_count": 3,
+      "weighted_signal": 0.38,
+      "control_change_signal": 0.04,
+      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-01",
+          "title": "Eritrea Has \"No Objection\" to Talks with Ethiopia If Preconditions Are Met, Says Asmara Official - Borkena",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Borkena",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0VKR3RxUnNFU3lNQV9JZ0hmaktmbHQxTXJURWdtLWo5YTV2bEJoM19sQ2tVYjgxOFlLenZ5aVVTUTZCUmhTdVNrWElLRGQ0bUdGMkZpRUw5UVRFN1BiUXl6N3dGdzNZeVY3cVU1M1NLdU94WEtaeEZRb0lTQ2FNWEFrWGZFN0FJbW1KMzJNMkhyb1FTQ0ZnSXdZOWYwczNrWW9BLXh3TFVRT25oVkVHTkdaeUc?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "title": "Abiy Ahmed Tells Parliament “Destruction Will Fall Upon Eritrea” Unless Asmara Changes Course, but Rules Out Invasion - Zegabi",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Zegabi",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKakRtZENKa1NwR2lCOGVVS3dGSXQzTldvSjVNYVkwd2V4QnJqOWdFelBmeFFCZ2ktUE5vVFZoQ1pyaVZtNzdsa3BISW9iUQ?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-18",
+          "title": "Ethiopia-Eritrea: Asmara forces regain control of the border town of Badme - Agenzia Nova",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Agenzia Nova",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMk53M2tHVS13SmFxUV8xbW5iQUlzQzhhVlhnSWhWdS1JTDlZaGpHdzdtZjk4czBvMW1TaXp6UGsyU3BOQi1BV0VPWkdBY3lYdUZxbXItZjRzUWQ2eXVoU2tXMnpfOVpqa3RDN1pLVTVmT2VoNFRfN2thU3U5Y3RIRE9WYTV0bXI4S1NKYS1zMUttUF9lc0NXOGFBRWRoN3hhNFpoRmNMWk1BR19meGhjWmh3eXFSamtl?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Addis Ababa",
+      "risk_index": 4,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 5,
+      "weighted_signal": 0.15,
       "control_change_signal": 0,
-      "explanation": "6 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-11-17",
@@ -213,45 +258,23 @@
       ]
     },
     {
-      "region": "Eritrea",
-      "risk_index": 4,
+      "region": "Amhara",
+      "risk_index": 2,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 3,
-      "weighted_signal": 0.16,
-      "control_change_signal": 0.05,
-      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "event_count": 1,
+      "weighted_signal": 0.15,
+      "control_change_signal": 0,
+      "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
-          "date": "2026-11-27",
-          "title": "Abiy Ahmed Tells Parliament “Destruction Will Fall Upon Eritrea” Unless Asmara Changes Course, but Rules Out Invasion - Zegabi",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Zegabi",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKakRtZENKa1NwR2lCOGVVS3dGSXQzTldvSjVNYVkwd2V4QnJqOWdFelBmeFFCZ2ktUE5vVFZoQ1pyaVZtNzdsa3BISW9iUQ?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-18",
-          "title": "Ethiopia-Eritrea: Asmara forces regain control of the border town of Badme - Agenzia Nova",
+          "date": "2026-12-01",
+          "title": "Ethiopia: Fano militias claim responsibility for downing federal military aircraft at Bahir Dar base - Agenzia Nova",
           "grade": "REPORTED",
           "sources": [
             {
               "outlet": "Agenzia Nova",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMk53M2tHVS13SmFxUV8xbW5iQUlzQzhhVlhnSWhWdS1JTDlZaGpHdzdtZjk4czBvMW1TaXp6UGsyU3BOQi1BV0VPWkdBY3lYdUZxbXItZjRzUWQ2eXVoU2tXMnpfOVpqa3RDN1pLVTVmT2VoNFRfN2thU3U5Y3RIRE9WYTV0bXI4S1NKYS1zMUttUF9lc0NXOGFBRWRoN3hhNFpoRmNMWk1BR19meGhjWmh3eXFSamtl?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-09",
-          "title": "Moderate mag. 4.3 earthquake - Northern Red Sea Region, 93 km north of Asmara, Maekel Region, Eritrea, on Monday, Nov 9, 2026, at 04:11 am (Asmara time) - Volcano Discovery",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Volcano Discovery",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHExd2pZMnZmUS1XblFtY3E5ZEVUR3RTa1l6YUw3Rnp6STA2dFBHYzVJNnRiUFZFQjJhajJKaGFLdVQzWDBFZFpYYVlaX3F5VHFuNVFnODRndUxJV3NFN294bXROWkc0dElYdGJNY0dKU0cxMlpqVzVIRDdUQVhrb18zSGNVdXhkZEpGYUthNUxsdkNYYlU0RXNLV2R6bUJUY0NEaGhqTFlIZGxEME1DZGNNTW5kdjJnd2c?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTUxKc0VyV2RBX1VjVU50SHZPWnI2U0xSbS1ONzlwZ0RMRVVveGZ2MU5SNkRnZmgwWHF0MHlFWThfUDdsMXVnV3JOWnZIMXg0aFVpanJTTE1mU3J1d3lLV05pZk1SeVB3aF9CNFQxU0MxQl94LWxuRkxXLVgtY2NqSl9jZXpnaV9RMmdxYmpJbkNEdGFTNFM2a0dNWFZCRF9BMUJZbUlPaUo5NzZTYTdQd1VveFZtR1FKbnJKSmJCcndCTkxiRWpsTEw5emRNeU0x?oc=5"
             }
           ]
         }
@@ -259,11 +282,11 @@
     },
     {
       "region": "Western Tigray",
-      "risk_index": 2,
+      "risk_index": 1,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 1,
-      "weighted_signal": 0.11,
+      "weighted_signal": 0.09,
       "control_change_signal": 0,
       "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -286,7 +309,7 @@
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 1,
-      "weighted_signal": 0.06,
+      "weighted_signal": 0.05,
       "control_change_signal": 0,
       "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -298,29 +321,6 @@
             {
               "outlet": "Bioengineer.org",
               "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2ZxUWxFMllIUUdOZ2lEdXprUUVKYWZPM0NQbk92YkwxNlZFRWUxajh3NE5YakxucnFjdVJYNXBnS0IyVThhcFpPX0dMMXBBbDQyMGpNTUZvdVRSbldXY050WWdEV1Qtd1lQQ1NyTmwwNkxYa1VrNmk0azl3VEVjcHJjZzBhRTRfS0hGbzN2M21xenUzY19yTzc4YVBmVHRTb19nSjVjRXBLSXJsWHFYajVFT2o1dw?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Northern Tigray",
-      "risk_index": 0,
-      "level": "WATCH",
-      "uncertainty": 25,
-      "event_count": 1,
-      "weighted_signal": 0.0,
-      "control_change_signal": 0,
-      "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-11-09",
-          "title": "Ethiopian Airlines suspends flights to three northern Tigray airports - GhanaWeb",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "GhanaWeb",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdTBsTzBYQlNDdjhmVHlXVXhCSUJhMmRqTXBwMzVXY19GRkpnb3k4OUpKV1U0VE5VNkVIWW9KazN5NTg3bFdibEhVRDNDeXdoVEpielYybHpzYnlMVUFzeFlNblppeXo1MzhXZFFfQmduQ0pUN2xKWEJKNXFxOWhfSlBDcXYtTjdCV0VCWkpFbHBGMkhjV3c3S21LVHB6dWtwNWpCSDdzTm5BaWVpS2RFM1kzQXdZS2FLdEduTmVSTnBLY0lLb003VVZkR0w4dw?oc=5"
             }
           ]
         }
