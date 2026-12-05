@@ -5924,7 +5924,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 04 Dec 2026 17:47:56 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-05T10:45:48.566375+00:00"
  },
  {
   "title": "Ethiopia: Abiy Ahmed to Become President in April 2027 - Bénin Web TV",
@@ -5935,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 05 Dec 2026 00:33:37 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-05T10:45:48.566375+00:00"
  },
  {
   "title": "The Long Road To Rebuilding Lives: Displaced By Conflict, Tested By Climate - The Reporter Ethiopia",
@@ -5946,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 05 Dec 2026 07:00:26 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-05T10:45:48.566375+00:00"
  },
  {
   "title": "US Lawmaker Proposes Trade, Mineral Deals To Curb Horn Of Africa Conflicts - The Reporter Ethiopia",
@@ -5957,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 05 Dec 2026 07:26:49 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-05T10:45:48.566375+00:00"
  },
  {
   "title": "Daily_Brief: #Ethiopia reportedly used as transit route for #UAE military supplies to #Sudan's RSF via #Somaliland, report says - Addis Standard",
@@ -5968,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 05 Dec 2026 06:24:41 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-05T10:45:48.566375+00:00"
  },
  {
   "title": "Bills Tie Trade Deals to Ethiopia, Eritrea Peace - Wisevoter",
@@ -5979,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 05 Dec 2026 07:44:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-05T10:45:48.566375+00:00"
  },
  {
   "title": "Mekelle 70 Enderta standings - Footboom",
@@ -5990,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 05 Dec 2026 01:17:55 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-05T10:45:48.566375+00:00"
  }
 ]
