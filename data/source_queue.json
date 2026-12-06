@@ -5960,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 04 Dec 2026 04:24:29 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-06T08:54:34.383494+00:00"
  },
  {
   "title": "Ethiopian lawmakers approve constitutional changes that will see prime minister become president - Los Angeles Times",
@@ -5971,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 04 Dec 2026 17:23:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-06T08:54:34.383494+00:00"
  },
  {
   "title": "Ethiopia scraps the prime minister’s post. 3 things to know as Abiy moves to the presidency - The Killeen Daily Herald",
@@ -5982,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 04 Dec 2026 19:42:05 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-06T08:54:34.383494+00:00"
  },
  {
   "title": "Ethiopia vote clears Abiy for executive presidency - NewsGhana",
@@ -5993,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 04 Dec 2026 21:54:34 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-06T08:54:34.383494+00:00"
  }
 ]
