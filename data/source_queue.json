@@ -5900,7 +5900,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 07 Dec 2026 06:00:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-07T08:34:07.254762+00:00"
  },
  {
   "title": "Ethiopia appoints interim Tigray government - www.standardmedia.co.ke",
@@ -5911,7 +5912,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 06 Dec 2026 06:54:01 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-07T08:34:07.254762+00:00"
  },
  {
   "title": "At least 183 killed in clashes in Ethiopia’s Amhara: UN - Eye Radio",
@@ -5922,7 +5924,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 06 Dec 2026 12:38:31 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-07T08:34:07.254762+00:00"
  },
  {
   "title": "Ethiopia-Tigray/ Tensions and fears of a return to war are rising - Bota Sot",
@@ -5933,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 06 Dec 2026 05:56:32 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-07T08:34:07.254762+00:00"
  },
  {
   "title": "Eritrea’s Opposition and the Unfinished Politics of Unity - horn review",
@@ -5944,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 07 Dec 2026 07:36:10 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-07T08:34:07.254762+00:00"
  },
  {
   "title": "Daily_Brief: #Nigeria, #Kenya only African countries among 15 non-member invitees to #Trump’s G20 summit; #Ethiopia absent - Addis Standard",
@@ -5955,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 07 Dec 2026 07:31:39 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-07T08:34:07.254762+00:00"
  },
  {
   "title": "UoH Scholar Contributes to UNESCO Inscription of Afar Customary Law | - UoH Herald",
@@ -5966,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 07 Dec 2026 04:41:33 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-07T08:34:07.254762+00:00"
  },
  {
   "title": "Ethiopia’s Quest for Sea Access ‘Elusive Sovereignty vs. Commercial Feasibility - Borkena",
@@ -5977,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 07 Dec 2026 01:50:21 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-07T08:34:07.254762+00:00"
  },
  {
   "title": "Ethiopia's Constitutional Crossroads: Has the Country Dismantled the Architecture of Division, or Merely Renovated It? - Borkena",
@@ -5988,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 07 Dec 2026 01:50:55 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-07T08:34:07.254762+00:00"
  }
 ]
