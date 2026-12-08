@@ -3781,7 +3781,7 @@
   },
   {
     "date": "2026-12-08",
-    "generated_at": "2026-12-08T08:15:06.648433+00:00",
+    "generated_at": "2026-12-08T20:32:26.570392+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
@@ -3812,13 +3812,13 @@
         "level": "WATCH"
       },
       {
-        "region": "Addis Ababa",
-        "risk_index": 13,
+        "region": "Amhara",
+        "risk_index": 15,
         "level": "WATCH"
       },
       {
-        "region": "Amhara",
-        "risk_index": 10,
+        "region": "Addis Ababa",
+        "risk_index": 13,
         "level": "WATCH"
       },
       {

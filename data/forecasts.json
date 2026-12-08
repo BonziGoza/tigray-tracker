@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08T08:15:06.648433+00:00",
+  "generated_at": "2026-12-08T20:32:26.570392+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 506,
+    "recent_event_records": 509,
     "regions_with_located_evidence": 8,
     "control_change_records": 3,
     "contested_or_early_records": 0,
-    "reported_records": 506,
-    "duplicate_records_ignored": 50,
+    "reported_records": 509,
+    "duplicate_records_ignored": 51,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
@@ -123,6 +123,51 @@
       ]
     },
     {
+      "region": "Amhara",
+      "risk_index": 15,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 3,
+      "weighted_signal": 0.58,
+      "control_change_signal": 0,
+      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-08",
+          "title": "EPRP calls for urgent humanitarian response in Tigray, Wag Hemra, North Gondar, says lives must not be sacrificed for political calculations - Addis Standard",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Addis Standard",
+              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQTcxcUszbm5nY2lMZ2JLd0Rodk10cTdZaUMwNTJVck1rbDlwOEhOLVVpbzc3MzR4Q1dJX29QVkxuTDRLZ0RfV1Bmdk15YlVKODVCRFRkdGhlY29tdGE2OUJhbXJQd3RtRDBGVDZpUTAycG9hRWNvTWVaamt3aUdyejBUX0tlSHhWWXlVYmxUWTRVQW84U28wdEd4cHNjQmlQZ1Y1NEV5UXRCNVBmc0JBTi1DRFdtOFg5dHlZSGR3alREanZ5UVlnZkFPOGk2eUotNi1uU2ZUQXdhcmljb0lUbDZNT2ZINGYyVDNNcnBYclM5aERscFBZ?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "title": "News: Su-27 fighter jet among military equipment damaged in weekend drone strike on Ethiopia’s Bahir Dar air base - Addis Standard",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Addis Standard",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOU5pUkprdUtGR0phdU85QklFOW5ORUdLNGZiY3Z2Y3A5RGJEYkg2VlBMUWdkLTRXcmpVX0xDRHdVSEVraG0tUGk4UUwxemZ5dk1OVUtOSG15dnpNWl95VGFKQlhEeUNUaU1lR0Q5eG0zVVdRY3JnTlR0cnhXbE1yc2xrc1RZa1VQdUd4dVF0cWhTSDctcE11ZDVyYXkyS0Zta21CbTlCYVFtOHpvNHc5ekppUmUzWWFmV1dtcHVmaVJuNWtqWE9ZeExYbGlfdw?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Ethiopia: Fano militias claim responsibility for downing federal military aircraft at Bahir Dar base - Agenzia Nova",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Agenzia Nova",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTUxKc0VyV2RBX1VjVU50SHZPWnI2U0xSbS1ONzlwZ0RMRVVveGZ2MU5SNkRnZmgwWHF0MHlFWThfUDdsMXVnV3JOWnZIMXg0aFVpanJTTE1mU3J1d3lLV05pZk1SeVB3aF9CNFQxU0MxQl94LWxuRkxXLVgtY2NqSl9jZXpnaV9RMmdxYmpJbkNEdGFTNFM2a0dNWFZCRF9BMUJZbUlPaUo5NzZTYTdQd1VveFZtR1FKbnJKSmJCcndCTkxiRWpsTEw5emRNeU0x?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "region": "Addis Ababa",
       "risk_index": 13,
       "level": "WATCH",
@@ -162,40 +207,6 @@
             {
               "outlet": "Borkena",
               "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamIyOFpaY2Nwc0l6Y3RBZGY2MzFROTlxRDVnZTdUeFBpYlNhU1RLNmxSLUNaTzdJbWlfN05DVTJKTmhSQXItQjkzQlRScjhOUDlJVEhVX0FHdGZ3aERmeDlGbENIQy1CdHFSTEZpZEZ3eFNOa3E4aHNfc29GRnpzMXlxazUwSEhMc3FzVFZnZWRtNDJyZlpBQklHS1o?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Amhara",
-      "risk_index": 10,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 2,
-      "weighted_signal": 0.22,
-      "control_change_signal": 0,
-      "explanation": "2 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-02",
-          "title": "News: Su-27 fighter jet among military equipment damaged in weekend drone strike on Ethiopia’s Bahir Dar air base - Addis Standard",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Addis Standard",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOU5pUkprdUtGR0phdU85QklFOW5ORUdLNGZiY3Z2Y3A5RGJEYkg2VlBMUWdkLTRXcmpVX0xDRHdVSEVraG0tUGk4UUwxemZ5dk1OVUtOSG15dnpNWl95VGFKQlhEeUNUaU1lR0Q5eG0zVVdRY3JnTlR0cnhXbE1yc2xrc1RZa1VQdUd4dVF0cWhTSDctcE11ZDVyYXkyS0Zta21CbTlCYVFtOHpvNHc5ekppUmUzWWFmV1dtcHVmaVJuNWtqWE9ZeExYbGlfdw?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-01",
-          "title": "Ethiopia: Fano militias claim responsibility for downing federal military aircraft at Bahir Dar base - Agenzia Nova",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Agenzia Nova",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTUxKc0VyV2RBX1VjVU50SHZPWnI2U0xSbS1ONzlwZ0RMRVVveGZ2MU5SNkRnZmgwWHF0MHlFWThfUDdsMXVnV3JOWnZIMXg0aFVpanJTTE1mU3J1d3lLV05pZk1SeVB3aF9CNFQxU0MxQl94LWxuRkxXLVgtY2NqSl9jZXpnaV9RMmdxYmpJbkNEdGFTNFM2a0dNWFZCRF9BMUJZbUlPaUo5NzZTYTdQd1VveFZtR1FKbnJKSmJCcndCTkxiRWpsTEw5emRNeU0x?oc=5"
             }
           ]
         }
