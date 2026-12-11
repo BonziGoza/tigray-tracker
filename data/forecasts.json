@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-11T03:33:12.158874+00:00",
+  "generated_at": "2026-12-11T20:57:11.837172+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 500,
+    "recent_event_records": 525,
     "regions_with_located_evidence": 8,
     "control_change_records": 2,
     "contested_or_early_records": 0,
-    "reported_records": 500,
-    "duplicate_records_ignored": 45,
+    "reported_records": 525,
+    "duplicate_records_ignored": 46,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
     {
       "name": "Continued localized conflict and shifting control",
-      "weight": 40,
+      "weight": 41,
       "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
     },
     {
       "name": "Wider cross-border escalation",
-      "weight": 45,
+      "weight": 44,
       "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
     },
     {
@@ -32,6 +32,51 @@
     }
   ],
   "regions": [
+    {
+      "region": "Central Tigray",
+      "risk_index": 29,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 10,
+      "weighted_signal": 0.73,
+      "control_change_signal": 0,
+      "explanation": "10 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-11",
+          "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "aljazeera.com",
+              "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "title": "Mekelle 70 Enderta standings - Footboom",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Footboom",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tZnBkalZfbF83My1TdFlPUlZZTUhDZ2NOUFYzMmZCRkRIV1N2U2d1VWRPVkUzTi1ROHVsYk5FRWoyQTFvbEl0Rmp0NVZwdFh6SFc0WUtjRFdOVjJGS3h5cWtBT0Ryd2JNNEptc2RWd09taXM2dkxzdk5TQQ?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Axum’s Hidar Tsion Celebration Brings Heritage Preservation, Peace and Economic Recovery into Focus in Ethiopia’s Tigray Region - Fana Media Corporation S.C",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Fana Media Corporation S.C",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOV9nSTlqUWtDZU85NU55MWZrVUpVbWgwZU1mLTVBVmMzSVhBRnZqZUdIN0VjU2hXbVBKaENhZDBWbjNSekRuMEJqZ2VqVklXbUdsRkZlQTJ3Tk15OVFYTGUxWHQzcWVrZHFCbXZzb1VKSWNJZ2xjdWk4di0wWHZZUVE4ZGQxV1QtWW5nUHlRN3IyM2R5c3JxSzk4TmJ6NXhWUzJENXhwaHg5Q1h1WkRwaWJ4V2J6S0xMRFN1UDRnTm1xeEptTXJ3VGFaQy1nLTJpNm1fRVJDNEpxaFlWNmJxU2ZWRzFYVTJ4cVB6dQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
     {
       "region": "Western Tigray",
       "risk_index": 12,
@@ -263,14 +308,29 @@
     },
     {
       "region": "Southern Tigray",
-      "risk_index": 6,
+      "risk_index": 8,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 4,
-      "weighted_signal": 0.1,
+      "event_count": 5,
+      "weighted_signal": 0.29,
       "control_change_signal": 0,
-      "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
+        {
+          "date": "2026-12-11",
+          "title": "Unlawful Shelling Kills Civilians in Southern Tigray, Ethiopia - Mirage News",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mirage News",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT01Fa3FfYjZ5aGlucDRHN0NPXzJobTBMWklLTW5oOGZ4QW5RVTZUNTFBWmxOWEZ6YzF5M2Z0cFJvX2E1RTlnTWJsZzlKSXVIb0RoNklHYTdTZ1drNXFEUHEwSlpaMkNEbThKTkZiZ1ZqcTcyaEhFeDc1RWxLT3FMbEVuYkdUQVhX?oc=5"
+            },
+            {
+              "outlet": "Human Rights Watch",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV0ZPbjZqY05hRGh2ZHdRaEtzZXNGZkVyVzNHblJ2bjZpU1BqYS1pelBuQ2NMZ2ZsM1lpQzVkZTlYNk5sMmsxX2xEdEZnMVJlVzdCUjFrNjFTV01IVzBlZjJtNnIwYWxJb0NBYVgyb1FZRzhWZlZwRjRkXzEycG1TbUdjTENnbHJ6WEtLbkJaRTZxbHVoWlBEVGZWSThJUQ?oc=5"
+            }
+          ]
+        },
         {
           "date": "2026-11-25",
           "title": "Ethiopia: Lethal Artillery Strikes On Civilian Neighbourhoods in Tigray's Alamata City Must Be Investigated As War Crimes - allAfrica.com",
@@ -290,62 +350,6 @@
             {
               "outlet": "Addis Standard",
               "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZUh5Rm9mNEk1MEtEYzRET0ZkTkxRc3RkcS1GcVR1cjhfa0JXeW95Xzg0SkF0TWFoTFpfZXBuVlB2dW9TTFpNSGJDb2hqSXc4TGxWZDE3N1l4ckctMDYwNjF6Q1hUaXRKLUZURXpXeWVvcTRJYVhVQ05Vc3laYzJYNEgtRUdqczV4S0NJaEtPYzE0clVtTm1OSnpvSWdrOEoxRDhHQ0JBTTBjYXBFTEhUS3VtTW5pRW04TTdLZGxIcG5wMlE?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-24",
-          "title": "Amnesty International Calls for Independent War Crimes Investigation into Alamata Artillery Strikes - ethiopiatoday.net",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "ethiopiatoday.net",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUMwQlEwWGFoZDFlR1ZuUFRhOG5Qdm5xcV9QUGhPbWVEaktMRHFPVUVhWVJiUkF6a0kwVDY4cDR2QWU1c3VZZ1ZpeUwwVlRpV0MwRmE0MElVZkNudTBlZkoxQ3ozN1VQcEZ3ZVRhZnQ4MFNYRnByX2lwNnRnbGVFbnl5aVNQeU1RbnRRdk9JQkhLbjBnSFJ2VllMeHJKTDdYMHg2eC1hVHRNYUw2Vk9YVGFuSm15VEZlSmduMW5zQWlIT01W?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Central Tigray",
-      "risk_index": 4,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 9,
-      "weighted_signal": 0.21,
-      "control_change_signal": 0,
-      "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-05",
-          "title": "Mekelle 70 Enderta standings - Footboom",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Footboom",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tZnBkalZfbF83My1TdFlPUlZZTUhDZ2NOUFYzMmZCRkRIV1N2U2d1VWRPVkUzTi1ROHVsYk5FRWoyQTFvbEl0Rmp0NVZwdFh6SFc0WUtjRFdOVjJGS3h5cWtBT0Ryd2JNNEptc2RWd09taXM2dkxzdk5TQQ?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-01",
-          "title": "Axum’s Hidar Tsion Celebration Brings Heritage Preservation, Peace and Economic Recovery into Focus in Ethiopia’s Tigray Region - Fana Media Corporation S.C",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Fana Media Corporation S.C",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOV9nSTlqUWtDZU85NU55MWZrVUpVbWgwZU1mLTVBVmMzSVhBRnZqZUdIN0VjU2hXbVBKaENhZDBWbjNSekRuMEJqZ2VqVklXbUdsRkZlQTJ3Tk15OVFYTGUxWHQzcWVrZHFCbXZzb1VKSWNJZ2xjdWk4di0wWHZZUVE4ZGQxV1QtWW5nUHlRN3IyM2R5c3JxSzk4TmJ6NXhWUzJENXhwaHg5Q1h1WkRwaWJ4V2J6S0xMRFN1UDRnTm1xeEptTXJ3VGFaQy1nLTJpNm1fRVJDNEpxaFlWNmJxU2ZWRzFYVTJ4cVB6dQ?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-01",
-          "title": "In shadow of war, thousands gather in Ethiopia’s Axum for major Orthodox festival - Africanews",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Africanews",
-              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZGJDYVgtQzlwOV9LVGg4eE1BZVVqZVlWdTR6YW9TNlE5UWJWWTRNU1lIU1h0aVNsc0JYcm1sckl2NmRmXzlaNS14S0l0cEFURFpTcDRzVERNUjNtWTJraXNxSlAzcnBkTHl5Mmk1YkVwUkVya2YzVVFWejVrOWpvQ2FjdHJUTkdqYkRKaUsxSi1LY3VSWXN3Z2x0ZEVXZDNUQzBkOW02RlVJU01jNm9aN1VCR3c2dDd3WGNmd2hBd9IBvwFBVV95cUxQZGJDYVgtQzlwOV9LVGg4eE1BZVVqZVlWdTR6YW9TNlE5UWJWWTRNU1lIU1h0aVNsc0JYcm1sckl2NmRmXzlaNS14S0l0cEFURFpTcDRzVERNUjNtWTJraXNxSlAzcnBkTHl5Mmk1YkVwUkVya2YzVVFWejVrOWpvQ2FjdHJUTkdqYkRKaUsxSi1LY3VSWXN3Z2x0ZEVXZDNUQzBkOW02RlVJU01jNm9aN1VCR3c2dDd3WGNmd2hBdw?oc=5"
             }
           ]
         }
