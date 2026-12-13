@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-12T11:10:55.739363+00:00",
+  "generated_at": "2026-12-13T02:58:24.424689+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 518,
+    "recent_event_records": 494,
     "regions_with_located_evidence": 8,
-    "control_change_records": 2,
+    "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 518,
-    "duplicate_records_ignored": 49,
+    "reported_records": 494,
+    "duplicate_records_ignored": 48,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
     {
       "name": "Continued localized conflict and shifting control",
-      "weight": 41,
+      "weight": 39,
       "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
     },
     {
       "name": "Wider cross-border escalation",
-      "weight": 44,
+      "weight": 45,
       "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
     },
     {
       "name": "Relative stabilization or a temporary pause",
-      "weight": 15,
+      "weight": 16,
       "rationale": "A pause remains plausible, but recent reports alone cannot establish a durable ceasefire or political settlement."
     }
   ],
   "regions": [
     {
       "region": "Southern Tigray",
-      "risk_index": 29,
+      "risk_index": 27,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 7,
-      "weighted_signal": 0.88,
+      "event_count": 8,
+      "weighted_signal": 0.91,
       "control_change_signal": 0,
-      "explanation": "7 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-12",
@@ -69,17 +69,13 @@
           ]
         },
         {
-          "date": "2026-12-11",
-          "title": "Unlawful Shelling Kills Civilians in Southern Tigray, Ethiopia - Mirage News",
+          "date": "2026-12-13",
+          "title": "Failed rains force families to survive on wild roots in southern Tigray - Ethiopia Observer",
           "grade": "REPORTED",
           "sources": [
             {
-              "outlet": "Mirage News",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT01Fa3FfYjZ5aGlucDRHN0NPXzJobTBMWklLTW5oOGZ4QW5RVTZUNTFBWmxOWEZ6YzF5M2Z0cFJvX2E1RTlnTWJsZzlKSXVIb0RoNklHYTdTZ1drNXFEUHEwSlpaMkNEbThKTkZiZ1ZqcTcyaEhFeDc1RWxLT3FMbEVuYkdUQVhX?oc=5"
-            },
-            {
-              "outlet": "Human Rights Watch",
-              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV0ZPbjZqY05hRGh2ZHdRaEtzZXNGZkVyVzNHblJ2bjZpU1BqYS1pelBuQ2NMZ2ZsM1lpQzVkZTlYNk5sMmsxX2xEdEZnMVJlVzdCUjFrNjFTV01IVzBlZjJtNnIwYWxJb0NBYVgyb1FZRzhWZlZwRjRkXzEycG1TbUdjTENnbHJ6WEtLbkJaRTZxbHVoWlBEVGZWSThJUQ?oc=5"
+              "outlet": "Ethiopia Observer",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSzJaTVJvSHVZNHBsSGdhLWN0ejVMUkRpWURBdTEwdXdKUmtHZVpTTWtBTW5DbDcwbldINS1LTFluRGhvRno4T2FEVm1NNU1BTWM0akxkeWNqaW9sLTB5dlJVQk9GRmVrVGExeEV1cUE3RF9pdFRUb1JScHNlMWVZMnJ3ZlMzeU9YT0ZDemNDZTNPcHNPMGdLN3lRSDBmQUVsd3Boa1JuSEFHYVB2amtVcWpGdS1acDQ?oc=5"
             }
           ]
         }
@@ -87,11 +83,11 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 25,
+      "risk_index": 21,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 8,
-      "weighted_signal": 0.6,
+      "weighted_signal": 0.51,
       "control_change_signal": 0,
       "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -131,12 +127,61 @@
       ]
     },
     {
+      "region": "Amhara",
+      "risk_index": 9,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 4,
+      "weighted_signal": 0.43,
+      "control_change_signal": 0,
+      "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-13",
+          "title": "Ethiopia hunger: FEWS NET warns of emergency in Tigray, Amhara and Afar as Sekota maize price hits a record - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RckVqYnZYd25HdTJzY1plMzNmcUsyNFZDalRkS1lyUzE3MVllRUpTNE1uRjl6Zk1ZbkZLZ1NfM3hEZGNOd2c?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "title": "#Video_News:-  EPRP calls for urgent humanitarian response in #Tigray, #Wag_Hemra, North #Gondar, says lives must not be sacrificed for political calculations\n\nwatch - Facebook",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Facebook",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWWVFN3BFLVZEWjItNmNDUHdjUEFkb1ZLV19KM01NNzZjMmJveDZOVTdmdWJwUURBTkk1dTV4RUZOWTN0U3RQUTA3amxoODVBVmpzWUliNFVOR3VuV0FMSC1JajNiQUJQN2tvamt3MXJVQjYtblR0Sm1IOUhZWWhYcUJ2WHJIQTVwb3RPM2xUVW1tY3c0RlFsOWlVcy0ybW5sSlJhU2YzVG8zLUlqNVBubnhqOG5KdmJTazBpd1VzVVd4akNUSkVRdzhDZ2tvRDRWYXR5NDFGdXBEb0lKS19VMA?oc=5"
+            },
+            {
+              "outlet": "Facebook",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZS1zMjdNaDMwd3llcFlEU0FBVTdpRXdLU2RPNExtOG05MGlKXzQ3dUVqSmhjaURTenhfZy1FOEFZZEdvR2NVVm9JX1h1NFMyaDI5Z3pzQlFyUzdLRjVaTDNZZDZjbm9JVFY1NVp4eExFNHNseEp1WTI2NWRLMTY0MzRISEJsUkkwNDBVY2Rvc0pLTDhkRWxYMndUNmU1bXozNlVnaFhDWV91LVoyNWRFd2ZwSW9aZlM4Q2VpVlRuV1o3eFItRWh0NEJIYmtqZUw4aVl4ZXdad2EwcmZHQ1djOQ?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "title": "News: Su-27 fighter jet among military equipment damaged in weekend drone strike on Ethiopia’s Bahir Dar air base - Addis Standard",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Addis Standard",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOU5pUkprdUtGR0phdU85QklFOW5ORUdLNGZiY3Z2Y3A5RGJEYkg2VlBMUWdkLTRXcmpVX0xDRHdVSEVraG0tUGk4UUwxemZ5dk1OVUtOSG15dnpNWl95VGFKQlhEeUNUaU1lR0Q5eG0zVVdRY3JnTlR0cnhXbE1yc2xrc1RZa1VQdUd4dVF0cWhTSDctcE11ZDVyYXkyS0Zta21CbTlCYVFtOHpvNHc5ekppUmUzWWFmV1dtcHVmaVJuNWtqWE9ZeExYbGlfdw?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "region": "Western Tigray",
-      "risk_index": 10,
+      "risk_index": 9,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 3,
-      "weighted_signal": 0.23,
+      "weighted_signal": 0.19,
       "control_change_signal": 0,
       "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -177,11 +222,11 @@
     },
     {
       "region": "Northwestern Tigray",
-      "risk_index": 9,
+      "risk_index": 8,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 3,
-      "weighted_signal": 0.2,
+      "weighted_signal": 0.17,
       "control_change_signal": 0,
       "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -221,61 +266,12 @@
       ]
     },
     {
-      "region": "Amhara",
-      "risk_index": 8,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 3,
-      "weighted_signal": 0.31,
-      "control_change_signal": 0,
-      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-09",
-          "title": "#Video_News:-  EPRP calls for urgent humanitarian response in #Tigray, #Wag_Hemra, North #Gondar, says lives must not be sacrificed for political calculations\n\nwatch - Facebook",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Facebook",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWWVFN3BFLVZEWjItNmNDUHdjUEFkb1ZLV19KM01NNzZjMmJveDZOVTdmdWJwUURBTkk1dTV4RUZOWTN0U3RQUTA3amxoODVBVmpzWUliNFVOR3VuV0FMSC1JajNiQUJQN2tvamt3MXJVQjYtblR0Sm1IOUhZWWhYcUJ2WHJIQTVwb3RPM2xUVW1tY3c0RlFsOWlVcy0ybW5sSlJhU2YzVG8zLUlqNVBubnhqOG5KdmJTazBpd1VzVVd4akNUSkVRdzhDZ2tvRDRWYXR5NDFGdXBEb0lKS19VMA?oc=5"
-            },
-            {
-              "outlet": "Facebook",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZS1zMjdNaDMwd3llcFlEU0FBVTdpRXdLU2RPNExtOG05MGlKXzQ3dUVqSmhjaURTenhfZy1FOEFZZEdvR2NVVm9JX1h1NFMyaDI5Z3pzQlFyUzdLRjVaTDNZZDZjbm9JVFY1NVp4eExFNHNseEp1WTI2NWRLMTY0MzRISEJsUkkwNDBVY2Rvc0pLTDhkRWxYMndUNmU1bXozNlVnaFhDWV91LVoyNWRFd2ZwSW9aZlM4Q2VpVlRuV1o3eFItRWh0NEJIYmtqZUw4aVl4ZXdad2EwcmZHQ1djOQ?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "title": "News: Su-27 fighter jet among military equipment damaged in weekend drone strike on Ethiopia’s Bahir Dar air base - Addis Standard",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Addis Standard",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOU5pUkprdUtGR0phdU85QklFOW5ORUdLNGZiY3Z2Y3A5RGJEYkg2VlBMUWdkLTRXcmpVX0xDRHdVSEVraG0tUGk4UUwxemZ5dk1OVUtOSG15dnpNWl95VGFKQlhEeUNUaU1lR0Q5eG0zVVdRY3JnTlR0cnhXbE1yc2xrc1RZa1VQdUd4dVF0cWhTSDctcE11ZDVyYXkyS0Zta21CbTlCYVFtOHpvNHc5ekppUmUzWWFmV1dtcHVmaVJuNWtqWE9ZeExYbGlfdw?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-01",
-          "title": "Ethiopia: Fano militias claim responsibility for downing federal military aircraft at Bahir Dar base - Agenzia Nova",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Agenzia Nova",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTUxKc0VyV2RBX1VjVU50SHZPWnI2U0xSbS1ONzlwZ0RMRVVveGZ2MU5SNkRnZmgwWHF0MHlFWThfUDdsMXVnV3JOWnZIMXg0aFVpanJTTE1mU3J1d3lLV05pZk1SeVB3aF9CNFQxU0MxQl94LWxuRkxXLVgtY2NqSl9jZXpnaV9RMmdxYmpJbkNEdGFTNFM2a0dNWFZCRF9BMUJZbUlPaUo5NzZTYTdQd1VveFZtR1FKbnJKSmJCcndCTkxiRWpsTEw5emRNeU0x?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "region": "Addis Ababa",
-      "risk_index": 8,
+      "risk_index": 7,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.3,
+      "weighted_signal": 0.25,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -316,11 +312,11 @@
     },
     {
       "region": "Eritrea",
-      "risk_index": 7,
+      "risk_index": 6,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 4,
-      "weighted_signal": 0.46,
+      "weighted_signal": 0.39,
       "control_change_signal": 0,
       "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -363,7 +359,7 @@
       "region": "Eastern Tigray",
       "risk_index": 0,
       "level": "WATCH",
-      "uncertainty": 42,
+      "uncertainty": 35,
       "event_count": 1,
       "weighted_signal": 0.01,
       "control_change_signal": 0,
