@@ -4101,17 +4101,17 @@
   },
   {
     "date": "2026-12-13",
-    "generated_at": "2026-12-13T02:58:24.424689+00:00",
+    "generated_at": "2026-12-13T17:50:12.707218+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
         "name": "Continued localized conflict and shifting control",
-        "weight": 39,
+        "weight": 37,
         "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
       },
       {
         "name": "Wider cross-border escalation",
-        "weight": 45,
+        "weight": 47,
         "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
       },
       {
@@ -4142,6 +4142,11 @@
         "level": "WATCH"
       },
       {
+        "region": "Eritrea",
+        "risk_index": 8,
+        "level": "WATCH"
+      },
+      {
         "region": "Northwestern Tigray",
         "risk_index": 8,
         "level": "WATCH"
@@ -4149,11 +4154,6 @@
       {
         "region": "Addis Ababa",
         "risk_index": 7,
-        "level": "WATCH"
-      },
-      {
-        "region": "Eritrea",
-        "risk_index": 6,
         "level": "WATCH"
       },
       {

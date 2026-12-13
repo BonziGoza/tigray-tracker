@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-13T02:58:24.424689+00:00",
+  "generated_at": "2026-12-13T17:50:12.707218+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 494,
+    "recent_event_records": 521,
     "regions_with_located_evidence": 8,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 494,
+    "reported_records": 521,
     "duplicate_records_ignored": 48,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
     {
       "name": "Continued localized conflict and shifting control",
-      "weight": 39,
+      "weight": 37,
       "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
     },
     {
       "name": "Wider cross-border escalation",
-      "weight": 45,
+      "weight": 47,
       "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
     },
     {
@@ -221,6 +221,51 @@
       ]
     },
     {
+      "region": "Eritrea",
+      "risk_index": 8,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 5,
+      "weighted_signal": 0.56,
+      "control_change_signal": 0,
+      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-11",
+          "title": "Why is the UK blocking visitor visas for Eritreans?",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "aljazeera.com",
+              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Eritrea UK visa ban: Asmara threatens reciprocal measures as BBC sources describe conscription roundups - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80SGp6ZTNwZ1BSNHhteXJuRF9WWDlEdkFlTlZqNUsxQUZfRk5aRXAtd2UzLWdoZFo0Y2FMSWp3Nm5ybDlYUWc?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "title": "Asmara rally: Eritrea holds second “Mobilization for National Security” event in three days - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwQ0F0cERuVTFpdnFUbm1PN1hpQjlkb1Nrd2lBS0E1NERrY0FNcTJJNm1GTGQxWmpfaEduWnpoVnBKdWNqZ1E?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "region": "Northwestern Tigray",
       "risk_index": 8,
       "level": "WATCH",
@@ -305,51 +350,6 @@
             {
               "outlet": "Mereja",
               "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9NcXo1eENONnlPUFpuV1BuZU9kMDNfeVkwR1pSVWZJaFlCWDAwV0FYSWY5UldiWF9XRkhHMVlNQ1VEWXo1SXc?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Eritrea",
-      "risk_index": 6,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 4,
-      "weighted_signal": 0.39,
-      "control_change_signal": 0,
-      "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-11",
-          "title": "Why is the UK blocking visitor visas for Eritreans?",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "aljazeera.com",
-              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Asmara rally: Eritrea holds second “Mobilization for National Security” event in three days - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwQ0F0cERuVTFpdnFUbm1PN1hpQjlkb1Nrd2lBS0E1NERrY0FNcTJJNm1GTGQxWmpfaEduWnpoVnBKdWNqZ1E?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-01",
-          "title": "Eritrea Has \"No Objection\" to Talks with Ethiopia If Preconditions Are Met, Says Asmara Official - Borkena",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Borkena",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0VKR3RxUnNFU3lNQV9JZ0hmaktmbHQxTXJURWdtLWo5YTV2bEJoM19sQ2tVYjgxOFlLenZ5aVVTUTZCUmhTdVNrWElLRGQ0bUdGMkZpRUw5UVRFN1BiUXl6N3dGdzNZeVY3cVU1M1NLdU94WEtaeEZRb0lTQ2FNWEFrWGZFN0FJbW1KMzJNMkhyb1FTQ0ZnSXdZOWYwczNrWW9BLXh3TFVRT25oVkVHTkdaeUc?oc=5"
             }
           ]
         }
