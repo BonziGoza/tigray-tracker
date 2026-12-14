@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T17:50:12.707218+00:00",
+  "generated_at": "2026-12-14T07:58:29.029428+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 521,
+    "recent_event_records": 523,
     "regions_with_located_evidence": 8,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 521,
+    "reported_records": 523,
     "duplicate_records_ignored": 48,
     "overall_evidence_uncertainty": 55
   },
@@ -37,10 +37,10 @@
       "risk_index": 27,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 8,
-      "weighted_signal": 0.91,
+      "event_count": 9,
+      "weighted_signal": 1.07,
       "control_change_signal": 0,
-      "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-12",
@@ -50,6 +50,17 @@
             {
               "outlet": "Mereja",
               "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1Fb0dJUjllS1ktS3Itdy1XSVk5U1dobVllR3BhXzJORklfd3VWVi1oaXNNMWwtNWpjejFlcEJaM2l3MVlEUlE?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Southern Tigray drought: seven dead in Neksege as zone says 1.2 million need food aid and seven woredas got none - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1Y05WZ0FZcUFTaGs3TUxIVXRvZk92RUVkX2prYkJfT0g5ZS1ZSzdrNl9ieXZjd3oxTFl6RTJpTWJYUjg2T0E?oc=5"
             }
           ]
         },
@@ -67,27 +78,16 @@
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51VDlCa1FsSWZaT0lnNTdTd2xkaWF2VndKTDJvYkphQ3UzMklFYmtkRFZZdzZTUTdMOGdzRWd0ZTlDbHVRUm5zUXdhdHdnQjBBMmM4aGZHUEVGd0k?oc=5"
             }
           ]
-        },
-        {
-          "date": "2026-12-13",
-          "title": "Failed rains force families to survive on wild roots in southern Tigray - Ethiopia Observer",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Ethiopia Observer",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSzJaTVJvSHVZNHBsSGdhLWN0ejVMUkRpWURBdTEwdXdKUmtHZVpTTWtBTW5DbDcwbldINS1LTFluRGhvRno4T2FEVm1NNU1BTWM0akxkeWNqaW9sLTB5dlJVQk9GRmVrVGExeEV1cUE3RF9pdFRUb1JScHNlMWVZMnJ3ZlMzeU9YT0ZDemNDZTNPcHNPMGdLN3lRSDBmQUVsd3Boa1JuSEFHYVB2amtVcWpGdS1acDQ?oc=5"
-            }
-          ]
         }
       ]
     },
     {
       "region": "Central Tigray",
-      "risk_index": 21,
+      "risk_index": 18,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 8,
-      "weighted_signal": 0.51,
+      "weighted_signal": 0.43,
       "control_change_signal": 0,
       "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -127,12 +127,57 @@
       ]
     },
     {
+      "region": "Addis Ababa",
+      "risk_index": 8,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 6,
+      "weighted_signal": 0.39,
+      "control_change_signal": 0,
+      "explanation": "6 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-14",
+          "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of Addis Ababa - Ethiopia Observer",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Ethiopia Observer",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakpQTVVyVmJpd2pQUl9YSkJCeUVYNmthZlpaU2pIQ2h6ZE5XbmxkT0RmOTNSY0taci1RNXhralRXb0ZWVnh1OG9aUC1fazRLQzFQS2IxYWpYMGE0NUlWRy1reUZDaXd2MzdQWmxGMjVTRk04bWMwVWJDM09GRVg3Nk1TUlpzUXVJOTBSOUZjS2V6MGcwY2FwU0R0ZGh3YnNzMGlzbXpPZlNLUHItVlVaSmhteGFqRzNMeGFRV1pxaDdGWlU?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Abune Petros: Tigray church official says federal police took archbishop from Shire against his will before he was flown to Addis Ababa - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBBS0JwRUxaUzVtM3czMkx0ZDFJZEZvRDU2elVUWFJRWXRsNGg5VnEyR3ZLTm9GOElCRHc0TG9DMEgtTGpEa3c?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Ethiopia-Eritrea: Airstrike on the border, Addis Ababa's allied forces report 97 deaths. - Agenzia Nova",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Agenzia Nova",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZlI3WEU3eXR4VnFUOHJ4cHBRMkZJSWxrTUNBVWlUZzBtR3BRSVhvbjFJaXlzQWNwcXh3QTJsM2tfdmNOUnYtS1drbldoOTI4cWFZRFotTXNIY055RWJ4TDRudlhXWGl2ODY2M3VmbEtWVndLeUk2MkoySWFpUVdOS1poN3BqLU83NVV4Q1hraEJpeDhqLXRJTTZwOFptazNDcHhZMHkxVlcydW1icFNxbk95LXJRSHFDRnBB?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "region": "Amhara",
-      "risk_index": 9,
+      "risk_index": 8,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 4,
-      "weighted_signal": 0.43,
+      "weighted_signal": 0.36,
       "control_change_signal": 0,
       "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -176,57 +221,12 @@
       ]
     },
     {
-      "region": "Western Tigray",
-      "risk_index": 9,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 3,
-      "weighted_signal": 0.19,
-      "control_change_signal": 0,
-      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-07",
-          "title": "Tigrayan forces clash with army in Irob and return to north-western Tigray, ACLED says - Howl.Link",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Howl.Link",
-              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sYVk5WjZTd3pFTW9ETUtkNWpiZkhqWjhLZ2NOQ3N4NlRRVE9TYm1IMkVTTmR6QjFfbE1F?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "title": "TDF forces re-enter north-western Tigray: Reports - Ethiopia Observer",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Ethiopia Observer",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcjFvU1RtVjBhanFmTDc0Nm5aV195bkNBWVZMNU85cXBCZEd1anI0SHZ5aHZNVFBQb1E5WHZkSmh5MXhyUGxuNURYdW5BV2dhUmF0QkJZMk1KVnpvN2Z3TmFtT0kzbDhBUjVWUDdrTEd1RW9vbmtwR19QZ0E4aEtiellRM19YQm94QVFYZzgtM2J3SWZOTGRqdA?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-24",
-          "title": "Western Tigray: 1.2mn displaced still wait to return home - DNE Africa",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "DNE Africa",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JeHFjNHQ2Z3VZaFlIdDg3SnZjLTZ3d1JyQ2lhTExwU0Y1VGRSREV1RkluMG5UWF9EVE8yaS1jRjdRZkpIZmN3aDk5SWZOZGo3RXlCSVVzYnYtRWFyYmo5QmxKOE5qUFNGUlRzRi13Uy1WblRT?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "region": "Eritrea",
-      "risk_index": 8,
+      "risk_index": 7,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.56,
+      "weighted_signal": 0.47,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -266,12 +266,57 @@
       ]
     },
     {
-      "region": "Northwestern Tigray",
-      "risk_index": 8,
+      "region": "Western Tigray",
+      "risk_index": 7,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 3,
-      "weighted_signal": 0.17,
+      "weighted_signal": 0.16,
+      "control_change_signal": 0,
+      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-07",
+          "title": "Tigrayan forces clash with army in Irob and return to north-western Tigray, ACLED says - Howl.Link",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Howl.Link",
+              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sYVk5WjZTd3pFTW9ETUtkNWpiZkhqWjhLZ2NOQ3N4NlRRVE9TYm1IMkVTTmR6QjFfbE1F?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "title": "TDF forces re-enter north-western Tigray: Reports - Ethiopia Observer",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Ethiopia Observer",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcjFvU1RtVjBhanFmTDc0Nm5aV195bkNBWVZMNU85cXBCZEd1anI0SHZ5aHZNVFBQb1E5WHZkSmh5MXhyUGxuNURYdW5BV2dhUmF0QkJZMk1KVnpvN2Z3TmFtT0kzbDhBUjVWUDdrTEd1RW9vbmtwR19QZ0E4aEtiellRM19YQm94QVFYZzgtM2J3SWZOTGRqdA?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Western Tigray: 1.2mn displaced still wait to return home - DNE Africa",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "DNE Africa",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JeHFjNHQ2Z3VZaFlIdDg3SnZjLTZ3d1JyQ2lhTExwU0Y1VGRSREV1RkluMG5UWF9EVE8yaS1jRjdRZkpIZmN3aDk5SWZOZGo3RXlCSVVzYnYtRWFyYmo5QmxKOE5qUFNGUlRzRi13Uy1WblRT?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Northwestern Tigray",
+      "risk_index": 6,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 3,
+      "weighted_signal": 0.14,
       "control_change_signal": 0,
       "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -311,55 +356,10 @@
       ]
     },
     {
-      "region": "Addis Ababa",
-      "risk_index": 7,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 5,
-      "weighted_signal": 0.25,
-      "control_change_signal": 0,
-      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-10",
-          "title": "Abune Petros: Tigray church official says federal police took archbishop from Shire against his will before he was flown to Addis Ababa - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBBS0JwRUxaUzVtM3czMkx0ZDFJZEZvRDU2elVUWFJRWXRsNGg5VnEyR3ZLTm9GOElCRHc0TG9DMEgtTGpEa3c?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-03",
-          "title": "Ethiopia-Eritrea: Airstrike on the border, Addis Ababa's allied forces report 97 deaths. - Agenzia Nova",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Agenzia Nova",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZlI3WEU3eXR4VnFUOHJ4cHBRMkZJSWxrTUNBVWlUZzBtR3BRSVhvbjFJaXlzQWNwcXh3QTJsM2tfdmNOUnYtS1drbldoOTI4cWFZRFotTXNIY055RWJ4TDRudlhXWGl2ODY2M3VmbEtWVndLeUk2MkoySWFpUVdOS1poN3BqLU83NVV4Q1hraEJpeDhqLXRJTTZwOFptazNDcHhZMHkxVlcydW1icFNxbk95LXJRSHFDRnBB?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "title": "Eritrea open to talks with Ethiopia if Addis Ababa drops port claims, official says - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9NcXo1eENONnlPUFpuV1BuZU9kMDNfeVkwR1pSVWZJaFlCWDAwV0FYSWY5UldiWF9XRkhHMVlNQ1VEWXo1SXc?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "region": "Eastern Tigray",
       "risk_index": 0,
       "level": "WATCH",
-      "uncertainty": 35,
+      "uncertainty": 30,
       "event_count": 1,
       "weighted_signal": 0.01,
       "control_change_signal": 0,
