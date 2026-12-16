@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-16T01:15:29.912187+00:00",
+  "generated_at": "2026-12-16T12:31:37.811728+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 520,
+    "recent_event_records": 536,
     "regions_with_located_evidence": 7,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 520,
-    "duplicate_records_ignored": 43,
+    "reported_records": 536,
+    "duplicate_records_ignored": 44,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
     {
       "name": "Continued localized conflict and shifting control",
-      "weight": 37,
+      "weight": 36,
       "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
     },
     {
       "name": "Wider cross-border escalation",
-      "weight": 47,
+      "weight": 48,
       "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
     },
     {
@@ -128,14 +128,25 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 13,
+      "risk_index": 18,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 6,
-      "weighted_signal": 0.29,
+      "event_count": 8,
+      "weighted_signal": 0.72,
       "control_change_signal": 0,
-      "explanation": "6 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
+        {
+          "date": "2026-12-16",
+          "title": "U.S. Ambassador Ervin J. Massinga Visits Mekelle for Talks on Peace, Aid Transition, and Displaced Returns - Borkena",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Borkena",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcS1BYWY1dXFTeUF6aHFMM3JQSFRRN1pqZjJyLVBEQkROenNudzVVcjU4MjdQR1VTZHltUWtqU1ZjbUhHdkF4YVdBVUxVQzh0Tzd0VE5MNk92cDQxclFXYlZJMWs2VF95QmlZXzY3VXF0elk4djVqX2MwcnJOY1JidWJhdDJDTjZUWWlCS3FIN2hZcjVfaDNWRnRtV3ZpS3ZZU3B1Si1IVVV2MFN4bXZXYlRYWm83cHhHWWlmSmdQNTQ?oc=5"
+            }
+          ]
+        },
         {
           "date": "2026-12-11",
           "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
@@ -148,24 +159,13 @@
           ]
         },
         {
-          "date": "2026-12-05",
-          "title": "Mekelle 70 Enderta standings - Footboom",
+          "date": "2026-12-16",
+          "title": "Largest Earthquakes in or Near Adwa, Tigray, Ethiopia, on Record Since 1900 - Volcano Discovery",
           "grade": "REPORTED",
           "sources": [
             {
-              "outlet": "Footboom",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tZnBkalZfbF83My1TdFlPUlZZTUhDZ2NOUFYzMmZCRkRIV1N2U2d1VWRPVkUzTi1ROHVsYk5FRWoyQTFvbEl0Rmp0NVZwdFh6SFc0WUtjRFdOVjJGS3h5cWtBT0Ryd2JNNEptc2RWd09taXM2dkxzdk5TQQ?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-01",
-          "title": "Axum’s Hidar Tsion Celebration Brings Heritage Preservation, Peace and Economic Recovery into Focus in Ethiopia’s Tigray Region - Fana Media Corporation S.C",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Fana Media Corporation S.C",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOV9nSTlqUWtDZU85NU55MWZrVUpVbWgwZU1mLTVBVmMzSVhBRnZqZUdIN0VjU2hXbVBKaENhZDBWbjNSekRuMEJqZ2VqVklXbUdsRkZlQTJ3Tk15OVFYTGUxWHQzcWVrZHFCbXZzb1VKSWNJZ2xjdWk4di0wWHZZUVE4ZGQxV1QtWW5nUHlRN3IyM2R5c3JxSzk4TmJ6NXhWUzJENXhwaHg5Q1h1WkRwaWJ4V2J6S0xMRFN1UDRnTm1xeEptTXJ3VGFaQy1nLTJpNm1fRVJDNEpxaFlWNmJxU2ZWRzFYVTJ4cVB6dQ?oc=5"
+              "outlet": "Volcano Discovery",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREVhc3NyaXI1Q1dMc0V2Y2l0eDdzQ280WWtoOWpZbXJha2dtTm9TdlFZYzRTQXFXTHZBb2V1dHJDM0liU2ZBQVFQLVpiR3NQQ1Y3ZjFtYXBValJDcFNnUHR0dmFHNWtYdjB4N1Vqa0F4VzNtUUZkYXRkTUlmaVlhMzdFVUYzN2I5S3diRE5YVkp1RHg0VDZqTVpPdWhTV3BiaDBnMktyZkU3Skk1YUtCR2JycHdkaTU3MzRMNkZHTkMxOXhHU0xrRTdtRXVGb0V3Ym5TcEYyb25NZENSc2NWeS1kNA?oc=5"
             }
           ]
         }
