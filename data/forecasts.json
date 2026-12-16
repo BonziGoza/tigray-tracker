@@ -1,46 +1,91 @@
 {
-  "generated_at": "2026-12-15T05:13:26.877276+00:00",
+  "generated_at": "2026-12-16T01:15:29.912187+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 529,
-    "regions_with_located_evidence": 8,
+    "recent_event_records": 520,
+    "regions_with_located_evidence": 7,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 529,
-    "duplicate_records_ignored": 48,
+    "reported_records": 520,
+    "duplicate_records_ignored": 43,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
     {
       "name": "Continued localized conflict and shifting control",
-      "weight": 35,
+      "weight": 37,
       "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
     },
     {
       "name": "Wider cross-border escalation",
-      "weight": 48,
+      "weight": 47,
       "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
     },
     {
       "name": "Relative stabilization or a temporary pause",
-      "weight": 17,
+      "weight": 16,
       "rationale": "A pause remains plausible, but recent reports alone cannot establish a durable ceasefire or political settlement."
     }
   ],
   "regions": [
     {
+      "region": "Addis Ababa",
+      "risk_index": 48,
+      "level": "GUARDED",
+      "uncertainty": 55,
+      "event_count": 7,
+      "weighted_signal": 1.3,
+      "control_change_signal": 0,
+      "explanation": "7 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-16",
+          "title": "How is Sudan’s war testing regional alliances?",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "aljazeera.com",
+              "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "aljazeera.com",
+              "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of Addis Ababa - Ethiopia Observer",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Ethiopia Observer",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakpQTVVyVmJpd2pQUl9YSkJCeUVYNmthZlpaU2pIQ2h6ZE5XbmxkT0RmOTNSY0taci1RNXhralRXb0ZWVnh1OG9aUC1fazRLQzFQS2IxYWpYMGE0NUlWRy1reUZDaXd2MzdQWmxGMjVTRk04bWMwVWJDM09GRVg3Nk1TUlpzUXVJOTBSOUZjS2V6MGcwY2FwU0R0ZGh3YnNzMGlzbXpPZlNLUHItVlVaSmhteGFqRzNMeGFRV1pxaDdGWlU?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "region": "Southern Tigray",
-      "risk_index": 23,
+      "risk_index": 18,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 9,
-      "weighted_signal": 0.9,
+      "event_count": 6,
+      "weighted_signal": 0.73,
       "control_change_signal": 0,
-      "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "6 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-12",
@@ -83,13 +128,13 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 15,
+      "risk_index": 13,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 8,
-      "weighted_signal": 0.36,
+      "event_count": 6,
+      "weighted_signal": 0.29,
       "control_change_signal": 0,
-      "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "6 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-11",
@@ -127,45 +172,45 @@
       ]
     },
     {
-      "region": "Addis Ababa",
-      "risk_index": 7,
+      "region": "Eritrea",
+      "risk_index": 5,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.32,
+      "weighted_signal": 0.33,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
-          "date": "2026-12-14",
-          "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of Addis Ababa - Ethiopia Observer",
+          "date": "2026-12-11",
+          "title": "Why is the UK blocking visitor visas for Eritreans?",
           "grade": "REPORTED",
           "sources": [
             {
-              "outlet": "Ethiopia Observer",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakpQTVVyVmJpd2pQUl9YSkJCeUVYNmthZlpaU2pIQ2h6ZE5XbmxkT0RmOTNSY0taci1RNXhralRXb0ZWVnh1OG9aUC1fazRLQzFQS2IxYWpYMGE0NUlWRy1reUZDaXd2MzdQWmxGMjVTRk04bWMwVWJDM09GRVg3Nk1TUlpzUXVJOTBSOUZjS2V6MGcwY2FwU0R0ZGh3YnNzMGlzbXpPZlNLUHItVlVaSmhteGFqRzNMeGFRV1pxaDdGWlU?oc=5"
+              "outlet": "aljazeera.com",
+              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
             }
           ]
         },
         {
-          "date": "2026-12-10",
-          "title": "Abune Petros: Tigray church official says federal police took archbishop from Shire against his will before he was flown to Addis Ababa - Mereja",
+          "date": "2026-12-13",
+          "title": "Eritrea UK visa ban: Asmara threatens reciprocal measures as BBC sources describe conscription roundups - Mereja",
           "grade": "REPORTED",
           "sources": [
             {
               "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBBS0JwRUxaUzVtM3czMkx0ZDFJZEZvRDU2elVUWFJRWXRsNGg5VnEyR3ZLTm9GOElCRHc0TG9DMEgtTGpEa3c?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80SGp6ZTNwZ1BSNHhteXJuRF9WWDlEdkFlTlZqNUsxQUZfRk5aRXAtd2UzLWdoZFo0Y2FMSWp3Nm5ybDlYUWc?oc=5"
             }
           ]
         },
         {
-          "date": "2026-12-03",
-          "title": "Ethiopia-Eritrea: Airstrike on the border, Addis Ababa's allied forces report 97 deaths. - Agenzia Nova",
+          "date": "2026-12-09",
+          "title": "Asmara rally: Eritrea holds second “Mobilization for National Security” event in three days - Mereja",
           "grade": "REPORTED",
           "sources": [
             {
-              "outlet": "Agenzia Nova",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZlI3WEU3eXR4VnFUOHJ4cHBRMkZJSWxrTUNBVWlUZzBtR3BRSVhvbjFJaXlzQWNwcXh3QTJsM2tfdmNOUnYtS1drbldoOTI4cWFZRFotTXNIY055RWJ4TDRudlhXWGl2ODY2M3VmbEtWVndLeUk2MkoySWFpUVdOS1poN3BqLU83NVV4Q1hraEJpeDhqLXRJTTZwOFptazNDcHhZMHkxVlcydW1icFNxbk95LXJRSHFDRnBB?oc=5"
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwQ0F0cERuVTFpdnFUbm1PN1hpQjlkb1Nrd2lBS0E1NERrY0FNcTJJNm1GTGQxWmpfaEduWnpoVnBKdWNqZ1E?oc=5"
             }
           ]
         }
@@ -173,11 +218,11 @@
     },
     {
       "region": "Amhara",
-      "risk_index": 7,
+      "risk_index": 5,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 4,
-      "weighted_signal": 0.31,
+      "weighted_signal": 0.26,
       "control_change_signal": 0,
       "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -221,59 +266,14 @@
       ]
     },
     {
-      "region": "Eritrea",
-      "risk_index": 6,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 5,
-      "weighted_signal": 0.4,
-      "control_change_signal": 0,
-      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-11",
-          "title": "Why is the UK blocking visitor visas for Eritreans?",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "aljazeera.com",
-              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "title": "Eritrea UK visa ban: Asmara threatens reciprocal measures as BBC sources describe conscription roundups - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80SGp6ZTNwZ1BSNHhteXJuRF9WWDlEdkFlTlZqNUsxQUZfRk5aRXAtd2UzLWdoZFo0Y2FMSWp3Nm5ybDlYUWc?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Asmara rally: Eritrea holds second “Mobilization for National Security” event in three days - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwQ0F0cERuVTFpdnFUbm1PN1hpQjlkb1Nrd2lBS0E1NERrY0FNcTJJNm1GTGQxWmpfaEduWnpoVnBKdWNqZ1E?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "region": "Western Tigray",
-      "risk_index": 6,
+      "risk_index": 5,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 3,
-      "weighted_signal": 0.13,
+      "event_count": 2,
+      "weighted_signal": 0.11,
       "control_change_signal": 0,
-      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "2 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-07",
@@ -296,17 +296,6 @@
               "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcjFvU1RtVjBhanFmTDc0Nm5aV195bkNBWVZMNU85cXBCZEd1anI0SHZ5aHZNVFBQb1E5WHZkSmh5MXhyUGxuNURYdW5BV2dhUmF0QkJZMk1KVnpvN2Z3TmFtT0kzbDhBUjVWUDdrTEd1RW9vbmtwR19QZ0E4aEtiellRM19YQm94QVFYZzgtM2J3SWZOTGRqdA?oc=5"
             }
           ]
-        },
-        {
-          "date": "2026-11-24",
-          "title": "Western Tigray: 1.2mn displaced still wait to return home - DNE Africa",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "DNE Africa",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JeHFjNHQ2Z3VZaFlIdDg3SnZjLTZ3d1JyQ2lhTExwU0Y1VGRSREV1RkluMG5UWF9EVE8yaS1jRjdRZkpIZmN3aDk5SWZOZGo3RXlCSVVzYnYtRWFyYmo5QmxKOE5qUFNGUlRzRi13Uy1WblRT?oc=5"
-            }
-          ]
         }
       ]
     },
@@ -316,7 +305,7 @@
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 3,
-      "weighted_signal": 0.12,
+      "weighted_signal": 0.1,
       "control_change_signal": 0,
       "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -350,29 +339,6 @@
             {
               "outlet": "Mereja",
               "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2a2JWY1l2dE5ja3NaUDFQUDQ0YUNjYTdGQVJvZ3dYLW8wN19rQ29HclgtWWFqeTktU21MR0JJUmtpTWNHSmc?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Eastern Tigray",
-      "risk_index": 0,
-      "level": "WATCH",
-      "uncertainty": 25,
-      "event_count": 1,
-      "weighted_signal": 0.0,
-      "control_change_signal": 0,
-      "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-11-24",
-          "title": "Hospital Study Identifies Major Determinants of Child Acute Malnutrition in Eastern Tigray - Bioengineer.org",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Bioengineer.org",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2ZxUWxFMllIUUdOZ2lEdXprUUVKYWZPM0NQbk92YkwxNlZFRWUxajh3NE5YakxucnFjdVJYNXBnS0IyVThhcFpPX0dMMXBBbDQyMGpNTUZvdVRSbldXY050WWdEV1Qtd1lQQ1NyTmwwNkxYa1VrNmk0azl3VEVjcHJjZzBhRTRfS0hGbzN2M21xenUzY19yTzc4YVBmVHRTb19nSjVjRXBLSXJsWHFYajVFT2o1dw?oc=5"
             }
           ]
         }
