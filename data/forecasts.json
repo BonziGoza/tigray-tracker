@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-17T16:38:26.614043+00:00",
+  "generated_at": "2026-12-17T21:16:43.627742+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 555,
+    "recent_event_records": 562,
     "regions_with_located_evidence": 7,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 555,
-    "duplicate_records_ignored": 42,
+    "reported_records": 562,
+    "duplicate_records_ignored": 43,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
     {
       "name": "Continued localized conflict and shifting control",
-      "weight": 41,
+      "weight": 42,
       "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
     },
     {
@@ -27,20 +27,20 @@
     },
     {
       "name": "Relative stabilization or a temporary pause",
-      "weight": 14,
+      "weight": 13,
       "rationale": "A pause remains plausible, but recent reports alone cannot establish a durable ceasefire or political settlement."
     }
   ],
   "regions": [
     {
       "region": "Addis Ababa",
-      "risk_index": 42,
+      "risk_index": 64,
       "level": "GUARDED",
       "uncertainty": 55,
-      "event_count": 7,
-      "weighted_signal": 1.1,
+      "event_count": 9,
+      "weighted_signal": 1.96,
       "control_change_signal": 0,
-      "explanation": "7 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-16",
@@ -65,13 +65,13 @@
           ]
         },
         {
-          "date": "2026-12-14",
-          "title": "Pope Leo XIV names his first 7 cardinals, including the archbishop of Addis Ababa - Ethiopia Observer",
+          "date": "2026-12-17",
+          "title": "U.S. Lobbying Firms Between Addis Ababa and Tigray: Who Is Behind the Battle for Influence in Washington? - موقع مسبار",
           "grade": "REPORTED",
           "sources": [
             {
-              "outlet": "Ethiopia Observer",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakpQTVVyVmJpd2pQUl9YSkJCeUVYNmthZlpaU2pIQ2h6ZE5XbmxkT0RmOTNSY0taci1RNXhralRXb0ZWVnh1OG9aUC1fazRLQzFQS2IxYWpYMGE0NUlWRy1reUZDaXd2MzdQWmxGMjVTRk04bWMwVWJDM09GRVg3Nk1TUlpzUXVJOTBSOUZjS2V6MGcwY2FwU0R0ZGh3YnNzMGlzbXpPZlNLUHItVlVaSmhteGFqRzNMeGFRV1pxaDdGWlU?oc=5"
+              "outlet": "موقع مسبار",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVGJnbHV5TWd1QkgtNUpxQU9OWmpiaXVDQUJIajhydnZ5YVJVdUI3d25VYTZTMEpWM1hCUWZ1bHlmQTktLS0zTXZqa3JYWnVhUTRHNUhNTXlDM3REUHN4UC03SDhtTTdhX1h6VnJPYWcyYjBoajU0enBPak9DQ3huZnlSVjRMRUMtX1RxTVVBa3hWNktsYjdQQUVBdmNoSl80UUk1WWN1VDY2Z3ZjbHEwWWRuMTBMRG5laW5RMVlpbDZFdk9ZWHpoYUcwQ21paWs?oc=5"
             }
           ]
         }
@@ -79,13 +79,13 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 15,
+      "risk_index": 17,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 7,
-      "weighted_signal": 0.6,
+      "event_count": 8,
+      "weighted_signal": 0.78,
       "control_change_signal": 0,
-      "explanation": "7 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-16",
@@ -99,6 +99,17 @@
           ]
         },
         {
+          "date": "2026-12-17",
+          "title": "Mekelle Mayor Pledges Closer Oversight to Keep Urban Corridor Project on Schedule - Fana Media Corporation S.C",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Fana Media Corporation S.C",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM3drbGJVODZkOXFJWDhVTHVLWDVFSHRUMWpiUGdIQW5TUG5yNHNSN0R1Qy10dEktMkRldVhpTEV1Um5yQk04OXJOVk01ZHpvZU5ReUZTdzBWd2g1WUdJOGRjdmNmZC12ZVZtak55UTJfbGNoTm1CT0JqZ0p5aG1WUV9jUV9wandDQzhHR3Q1N0ZVdGJFckxHRmQ3OW01Szh6aGJyS3VrZFZRbUpVRFNERk96cw?oc=5"
+            }
+          ]
+        },
+        {
           "date": "2026-12-11",
           "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
           "grade": "REPORTED",
@@ -106,17 +117,6 @@
             {
               "outlet": "aljazeera.com",
               "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Largest Earthquakes in or Near Adwa, Tigray, Ethiopia, on Record Since 1900 - Volcano Discovery",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Volcano Discovery",
-              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREVhc3NyaXI1Q1dMc0V2Y2l0eDdzQ280WWtoOWpZbXJha2dtTm9TdlFZYzRTQXFXTHZBb2V1dHJDM0liU2ZBQVFQLVpiR3NQQ1Y3ZjFtYXBValJDcFNnUHR0dmFHNWtYdjB4N1Vqa0F4VzNtUUZkYXRkTUlmaVlhMzdFVUYzN2I5S3diRE5YVkp1RHg0VDZqTVpPdWhTV3BiaDBnMktyZkU3Skk1YUtCR2JycHdkaTU3MzRMNkZHTkMxOXhHU0xrRTdtRXVGb0V3Ym5TcEYyb25NZENSc2NWeS1kNA?oc=5"
             }
           ]
         }
