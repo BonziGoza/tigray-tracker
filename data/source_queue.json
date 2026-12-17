@@ -5924,7 +5924,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 16 Dec 2026 18:59:42 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-17T02:29:14.569402+00:00"
  },
  {
   "title": "US ambassador travels to Ethiopia’s Tigray to press for dialogue - DNE Africa",
@@ -5935,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 16 Dec 2026 20:54:32 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-17T02:29:14.569402+00:00"
  },
  {
   "title": "Ethiopian rebel groups claim to have killed over 635 government soldiers in Amhara, Tigray - US Muslims",
@@ -5946,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 16 Dec 2026 19:26:09 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-17T02:29:14.569402+00:00"
  },
  {
   "title": "Tigray drought hits 39 woredas, disaster chief says, as US ambassador visits - Mereja",
@@ -5957,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 16 Dec 2026 21:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-17T02:29:14.569402+00:00"
  },
  {
   "title": "Egypt, Sudan and Eritrea express concern over Sudan border buildup, drone attacks - Sudan Tribune",
@@ -5968,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 16 Dec 2026 21:53:18 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-17T02:29:14.569402+00:00"
  },
  {
   "title": "Five Ethiopian Journalists Face Capital Terrorism Charges Over Amhara Conflict Coverage, Says CPJ - Borkena",
@@ -5979,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 16 Dec 2026 20:28:58 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-17T02:29:14.569402+00:00"
  },
  {
   "title": "Sunbeam over the Afar north of Fantale Crater - Mereja",
@@ -5990,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 16 Dec 2026 10:59:57 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-17T02:29:14.569402+00:00"
  }
 ]
