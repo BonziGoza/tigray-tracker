@@ -5924,7 +5924,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 17:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T18:57:56.080460+00:00"
  },
  {
   "title": "News: #TPLF accuses federal government of coercing displaced people to return to #Western_Tigray without security guarantees\n\nAddis Abeba — Tigray People's Liberation Front (TPLF) Chairman Debretsion Gebremichael (PhD) has accused the federal government of pressuring internally displaced persons (#I",
@@ -5935,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 14:33:17 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T18:57:56.080460+00:00"
  },
  {
   "title": "TPLF accuses federal government of coercing displaced people to return to Western Tigray without security guarantees - Addis Standard",
@@ -5946,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 14:20:44 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T18:57:56.080460+00:00"
  },
  {
   "title": "'Stand With Tigray' Rally Held In Boston - NewsBreak: Local News & Alerts",
@@ -5957,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 16 Dec 2026 19:42:57 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T18:57:56.080460+00:00"
  },
  {
   "title": "Ethiopia Pushes for Eritrea’s Coast as Red Sea Tensions Build - PrimeXBT",
@@ -5968,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 13:02:02 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T18:57:56.080460+00:00"
  },
  {
   "title": "Ethiopia: 'Across Tigray, I Have Heard an Intense Desire for a Return to Normalcy' - U.S. Ambassador - allAfrica.com",
@@ -5979,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 05:32:47 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T18:57:56.080460+00:00"
  },
  {
   "title": "Ethiopia and Tigray accuse each of launching offensives, fuelling fears of new war - GhanaWeb",
@@ -5990,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 10:45:15 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T18:57:56.080460+00:00"
  }
 ]

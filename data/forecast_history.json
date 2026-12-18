@@ -4411,7 +4411,7 @@
   },
   {
     "date": "2026-12-18",
-    "generated_at": "2026-12-18T13:56:24.393552+00:00",
+    "generated_at": "2026-12-18T18:57:56.301060+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
@@ -4447,12 +4447,12 @@
         "level": "WATCH"
       },
       {
-        "region": "Amhara",
-        "risk_index": 4,
+        "region": "Western Tigray",
+        "risk_index": 9,
         "level": "WATCH"
       },
       {
-        "region": "Western Tigray",
+        "region": "Amhara",
         "risk_index": 4,
         "level": "WATCH"
       },

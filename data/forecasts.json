@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T13:56:24.393552+00:00",
+  "generated_at": "2026-12-18T18:57:56.301060+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 564,
+    "recent_event_records": 569,
     "regions_with_located_evidence": 7,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 564,
-    "duplicate_records_ignored": 42,
+    "reported_records": 569,
+    "duplicate_records_ignored": 44,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
@@ -172,6 +172,51 @@
       ]
     },
     {
+      "region": "Western Tigray",
+      "risk_index": 9,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 3,
+      "weighted_signal": 0.43,
+      "control_change_signal": 0,
+      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-18",
+          "title": "TPLF accuses federal government of coercing displaced people to return to Western Tigray without security guarantees - Addis Standard",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Addis Standard",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVnk0RzNjcVZqYXJ3NEdFWGZCUENJbFhZUHljUUhQSno0ME9XSFVBZ0s4bWdIU2dMS1MtV0JaTmJIZXRxRWU3bXpmaGtMU1RLM3huWkxqUlM0STBHSldoTm1kRnRHUHFEZTlMZEpsZEo0WEhFUG9uSUdFUzNjVy1qYmhNN2RpcDVZYms2aFJIVlhpQ0JhcmVYTDYtWEN6TmI2ZExlNDJIZnpMc3pfNlBuX1dIUndIUm4zUXZrWFpkNkVlM3VRNzNvZThPVDFxYlFaazVkY3kwRXhweE0?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Tigrayan forces clash with army in Irob and return to north-western Tigray, ACLED says - Howl.Link",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Howl.Link",
+              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sYVk5WjZTd3pFTW9ETUtkNWpiZkhqWjhLZ2NOQ3N4NlRRVE9TYm1IMkVTTmR6QjFfbE1F?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "title": "TDF forces re-enter north-western Tigray: Reports - Ethiopia Observer",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Ethiopia Observer",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcjFvU1RtVjBhanFmTDc0Nm5aV195bkNBWVZMNU85cXBCZEd1anI0SHZ5aHZNVFBQb1E5WHZkSmh5MXhyUGxuNURYdW5BV2dhUmF0QkJZMk1KVnpvN2Z3TmFtT0kzbDhBUjVWUDdrTEd1RW9vbmtwR19QZ0E4aEtiellRM19YQm94QVFYZzgtM2J3SWZOTGRqdA?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "region": "Amhara",
       "risk_index": 4,
       "level": "WATCH",
@@ -215,40 +260,6 @@
             {
               "outlet": "Addis Standard",
               "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOU5pUkprdUtGR0phdU85QklFOW5ORUdLNGZiY3Z2Y3A5RGJEYkg2VlBMUWdkLTRXcmpVX0xDRHdVSEVraG0tUGk4UUwxemZ5dk1OVUtOSG15dnpNWl95VGFKQlhEeUNUaU1lR0Q5eG0zVVdRY3JnTlR0cnhXbE1yc2xrc1RZa1VQdUd4dVF0cWhTSDctcE11ZDVyYXkyS0Zta21CbTlCYVFtOHpvNHc5ekppUmUzWWFmV1dtcHVmaVJuNWtqWE9ZeExYbGlfdw?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Western Tigray",
-      "risk_index": 4,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 2,
-      "weighted_signal": 0.08,
-      "control_change_signal": 0,
-      "explanation": "2 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-07",
-          "title": "Tigrayan forces clash with army in Irob and return to north-western Tigray, ACLED says - Howl.Link",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Howl.Link",
-              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sYVk5WjZTd3pFTW9ETUtkNWpiZkhqWjhLZ2NOQ3N4NlRRVE9TYm1IMkVTTmR6QjFfbE1F?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "title": "TDF forces re-enter north-western Tigray: Reports - Ethiopia Observer",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Ethiopia Observer",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcjFvU1RtVjBhanFmTDc0Nm5aV195bkNBWVZMNU85cXBCZEd1anI0SHZ5aHZNVFBQb1E5WHZkSmh5MXhyUGxuNURYdW5BV2dhUmF0QkJZMk1KVnpvN2Z3TmFtT0kzbDhBUjVWUDdrTEd1RW9vbmtwR19QZ0E4aEtiellRM19YQm94QVFYZzgtM2J3SWZOTGRqdA?oc=5"
             }
           ]
         }
