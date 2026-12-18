@@ -5948,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 21:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T22:50:41.738430+00:00"
  },
  {
   "title": "Tigray Caretaker Administration Says Federal Authorities Will Lead Welkait, Humera Returns - Zegabi",
@@ -5959,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 19:41:04 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T22:50:41.738430+00:00"
  },
  {
   "title": "Christian refugee faces persecution with imminent repatriation to Eritrea, rights group says - www.christiandaily.com",
@@ -5970,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 19:55:13 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T22:50:41.738430+00:00"
  },
  {
   "title": "Egypt, Sudan and Eritrea launch Cairo follow-up talks on Red Sea and Nile - Mereja",
@@ -5981,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 19:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T22:50:41.738430+00:00"
  },
  {
   "title": "TPLF oo qaboojisey cabsida laga qabo waxa ka dhici kara Addis-Ababa - Garowe Online",
@@ -5992,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 17 Dec 2026 17:35:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-18T22:50:41.738430+00:00"
  }
 ]
