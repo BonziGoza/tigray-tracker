@@ -4411,7 +4411,7 @@
   },
   {
     "date": "2026-12-18",
-    "generated_at": "2026-12-18T06:39:06.586446+00:00",
+    "generated_at": "2026-12-18T13:56:24.393552+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
@@ -4438,7 +4438,7 @@
       },
       {
         "region": "Central Tigray",
-        "risk_index": 15,
+        "risk_index": 18,
         "level": "WATCH"
       },
       {

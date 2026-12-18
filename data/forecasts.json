@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T06:39:06.586446+00:00",
+  "generated_at": "2026-12-18T13:56:24.393552+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 554,
+    "recent_event_records": 564,
     "regions_with_located_evidence": 7,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 554,
-    "duplicate_records_ignored": 40,
+    "reported_records": 564,
+    "duplicate_records_ignored": 42,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
@@ -79,14 +79,25 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 15,
+      "risk_index": 18,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 7,
-      "weighted_signal": 0.65,
+      "event_count": 8,
+      "weighted_signal": 0.89,
       "control_change_signal": 0,
-      "explanation": "7 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
+        {
+          "date": "2026-12-18",
+          "title": "U.S. Ambassador’s Visit to Mekelle Focuses on Tigray Peace - https://kulu-media.com/",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "https://kulu-media.com/",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3eVU0YjRRVmJ0cmtGam5RYWMxT2FTUlVrbUt3WERvYWJwYXZpWlM2VEV6TXZMUFRWU0paTzFrSUxLYU5JaFF2U0dsWkJxa3RQU3pTTjVtMjRxa29RXzN2aFdMdk0?oc=5"
+            }
+          ]
+        },
         {
           "date": "2026-12-16",
           "title": "U.S. Ambassador Ervin J. Massinga Visits Mekelle for Talks on Peace, Aid Transition, and Displaced Returns - Borkena",
@@ -106,17 +117,6 @@
             {
               "outlet": "Fana Media Corporation S.C",
               "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM3drbGJVODZkOXFJWDhVTHVLWDVFSHRUMWpiUGdIQW5TUG5yNHNSN0R1Qy10dEktMkRldVhpTEV1Um5yQk04OXJOVk01ZHpvZU5ReUZTdzBWd2g1WUdJOGRjdmNmZC12ZVZtak55UTJfbGNoTm1CT0JqZ0p5aG1WUV9jUV9wandDQzhHR3Q1N0ZVdGJFckxHRmQ3OW01Szh6aGJyS3VrZFZRbUpVRFNERk96cw?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "aljazeera.com",
-              "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss"
             }
           ]
         }
