@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T22:50:41.897856+00:00",
+  "generated_at": "2026-12-19T02:15:30.245489+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 574,
+    "recent_event_records": 539,
     "regions_with_located_evidence": 7,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 574,
-    "duplicate_records_ignored": 44,
+    "reported_records": 539,
+    "duplicate_records_ignored": 43,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
@@ -34,11 +34,11 @@
   "regions": [
     {
       "region": "Addis Ababa",
-      "risk_index": 58,
+      "risk_index": 52,
       "level": "GUARDED",
       "uncertainty": 55,
       "event_count": 9,
-      "weighted_signal": 1.65,
+      "weighted_signal": 1.39,
       "control_change_signal": 0,
       "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -79,11 +79,11 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 18,
+      "risk_index": 15,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 8,
-      "weighted_signal": 0.89,
+      "weighted_signal": 0.75,
       "control_change_signal": 0,
       "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -124,11 +124,11 @@
     },
     {
       "region": "Southern Tigray",
-      "risk_index": 13,
+      "risk_index": 11,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.51,
+      "weighted_signal": 0.42,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -173,11 +173,11 @@
     },
     {
       "region": "Western Tigray",
-      "risk_index": 11,
+      "risk_index": 10,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 4,
-      "weighted_signal": 0.6,
+      "weighted_signal": 0.54,
       "control_change_signal": 0,
       "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -193,13 +193,13 @@
           ]
         },
         {
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "title": "Tigray Caretaker Administration Says Federal Authorities Will Lead Welkait, Humera Returns - Zegabi",
           "grade": "REPORTED",
           "sources": [
             {
               "outlet": "Zegabi",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCYWdpbmp3OGl0dnVUOTZqbDhneU9sU2JMY1NUVDlyalc3MGtEU0szTzFLVHdnd1ZXdldqZTd0MlBlY2Nla0Uxd2NNOE1Xdw?oc=5"
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BUGFaQVhCc3RSSHpWVXdNckJDLWdkN3MycVhVSXlWUDIyU0xpLXZRVWdYRlZBSFNBYzdsckxyb2M1R1FmeWdCZUpET2tWRDA?oc=5"
             }
           ]
         },
@@ -217,12 +217,57 @@
       ]
     },
     {
+      "region": "Eritrea",
+      "risk_index": 5,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 5,
+      "weighted_signal": 0.37,
+      "control_change_signal": 0,
+      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-19",
+          "title": "Ethiopia Shuts Embassy in Asmara, Expels Ten Eritrean Diplomats - UG Diplomat",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "UG Diplomat",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEkyS2c1Tm5wZ3IzT0FPSmt5SUpRTVFCZG9KQi1YS1NxdWpibnEzWWlUNGZZR3hadDNybi1GdlNPeXVHdkVZbFc4ckEya2d1eENmNDFXYkpNeHViT1ZsTDVfY2oxYW9KWVVrMVV0c0ZHQk9RNGNvbFBaNnVzUnMzOHdIQS14M3RRZ2xPczVkSXk0b2pWRHdiN3Bn?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Why is the UK blocking visitor visas for Eritreans?",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "aljazeera.com",
+              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Eritrea UK visa ban: Asmara threatens reciprocal measures as BBC sources describe conscription roundups - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80SGp6ZTNwZ1BSNHhteXJuRF9WWDlEdkFlTlZqNUsxQUZfRk5aRXAtd2UzLWdoZFo0Y2FMSWp3Nm5ybDlYUWc?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "region": "Amhara",
-      "risk_index": 4,
+      "risk_index": 3,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 4,
-      "weighted_signal": 0.18,
+      "weighted_signal": 0.15,
       "control_change_signal": 0,
       "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -266,57 +311,12 @@
       ]
     },
     {
-      "region": "Eritrea",
-      "risk_index": 3,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 5,
-      "weighted_signal": 0.24,
-      "control_change_signal": 0,
-      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-11",
-          "title": "Why is the UK blocking visitor visas for Eritreans?",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "aljazeera.com",
-              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "title": "Eritrea UK visa ban: Asmara threatens reciprocal measures as BBC sources describe conscription roundups - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80SGp6ZTNwZ1BSNHhteXJuRF9WWDlEdkFlTlZqNUsxQUZfRk5aRXAtd2UzLWdoZFo0Y2FMSWp3Nm5ybDlYUWc?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Asmara rally: Eritrea holds second “Mobilization for National Security” event in three days - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwQ0F0cERuVTFpdnFUbm1PN1hpQjlkb1Nrd2lBS0E1NERrY0FNcTJJNm1GTGQxWmpfaEduWnpoVnBKdWNqZ1E?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "region": "Northwestern Tigray",
-      "risk_index": 3,
+      "risk_index": 2,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 2,
-      "weighted_signal": 0.06,
+      "weighted_signal": 0.05,
       "control_change_signal": 0,
       "explanation": "2 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [

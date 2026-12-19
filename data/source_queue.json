@@ -5972,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 17 Dec 2026 16:15:08 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-19T02:15:30.037063+00:00"
  },
  {
   "title": "Tigray Caretaker Administration Says Federal Authorities Will Lead Welkait, Humera Returns - Zegabi",
@@ -5983,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 22:17:32 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-19T02:15:30.037063+00:00"
  },
  {
   "title": "Ethiopia Shuts Embassy in Asmara, Expels Ten Eritrean Diplomats - UG Diplomat",
@@ -5994,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 17 Dec 2026 23:00:37 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-19T02:15:30.037063+00:00"
  }
 ]
