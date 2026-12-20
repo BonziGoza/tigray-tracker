@@ -4529,7 +4529,7 @@
   },
   {
     "date": "2026-12-20",
-    "generated_at": "2026-12-20T18:26:13.414456+00:00",
+    "generated_at": "2026-12-20T22:27:02.533131+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
@@ -4560,13 +4560,13 @@
         "level": "WATCH"
       },
       {
-        "region": "Southern Tigray",
-        "risk_index": 9,
+        "region": "Western Tigray",
+        "risk_index": 10,
         "level": "WATCH"
       },
       {
-        "region": "Western Tigray",
-        "risk_index": 8,
+        "region": "Southern Tigray",
+        "risk_index": 9,
         "level": "WATCH"
       },
       {

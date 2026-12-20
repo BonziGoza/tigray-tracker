@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T18:26:13.414456+00:00",
+  "generated_at": "2026-12-20T22:27:02.533131+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 546,
+    "recent_event_records": 549,
     "regions_with_located_evidence": 7,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 546,
+    "reported_records": 549,
     "duplicate_records_ignored": 40,
     "overall_evidence_uncertainty": 55
   },
@@ -123,6 +123,51 @@
       ]
     },
     {
+      "region": "Western Tigray",
+      "risk_index": 10,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 5,
+      "weighted_signal": 0.62,
+      "control_change_signal": 0,
+      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-18",
+          "title": "TPLF accuses federal government of coercing displaced people to return to Western Tigray without security guarantees - Addis Standard",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Addis Standard",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVnk0RzNjcVZqYXJ3NEdFWGZCUENJbFhZUHljUUhQSno0ME9XSFVBZ0s4bWdIU2dMS1MtV0JaTmJIZXRxRWU3bXpmaGtMU1RLM3huWkxqUlM0STBHSldoTm1kRnRHUHFEZTlMZEpsZEo0WEhFUG9uSUdFUzNjVy1qYmhNN2RpcDVZYms2aFJIVlhpQ0JhcmVYTDYtWEN6TmI2ZExlNDJIZnpMc3pfNlBuX1dIUndIUm4zUXZrWFpkNkVlM3VRNzNvZThPVDFxYlFaazVkY3kwRXhweE0?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "title": "Federal committee to lead Welkait and Humera returns, Tigray interim official says - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBOWWdFTlEtNThFUnYwdnhGMHVfX29Yd2dRempQN0tBT1BBeWlwYXM1NDlkQW04V1k4eFZBcE9aS1RrVW56eFE?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "title": "Tigray Caretaker Administration Says Federal Authorities Will Lead Welkait, Humera Returns - Zegabi",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Zegabi",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BUGFaQVhCc3RSSHpWVXdNckJDLWdkN3MycVhVSXlWUDIyU0xpLXZRVWdYRlZBSFNBYzdsckxyb2M1R1FmeWdCZUpET2tWRDA?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "region": "Southern Tigray",
       "risk_index": 9,
       "level": "WATCH",
@@ -166,51 +211,6 @@
             {
               "outlet": "allAfrica.com",
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51VDlCa1FsSWZaT0lnNTdTd2xkaWF2VndKTDJvYkphQ3UzMklFYmtkRFZZdzZTUTdMOGdzRWd0ZTlDbHVRUm5zUXdhdHdnQjBBMmM4aGZHUEVGd0k?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Western Tigray",
-      "risk_index": 8,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 4,
-      "weighted_signal": 0.45,
-      "control_change_signal": 0,
-      "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-18",
-          "title": "TPLF accuses federal government of coercing displaced people to return to Western Tigray without security guarantees - Addis Standard",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Addis Standard",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVnk0RzNjcVZqYXJ3NEdFWGZCUENJbFhZUHljUUhQSno0ME9XSFVBZ0s4bWdIU2dMS1MtV0JaTmJIZXRxRWU3bXpmaGtMU1RLM3huWkxqUlM0STBHSldoTm1kRnRHUHFEZTlMZEpsZEo0WEhFUG9uSUdFUzNjVy1qYmhNN2RpcDVZYms2aFJIVlhpQ0JhcmVYTDYtWEN6TmI2ZExlNDJIZnpMc3pfNlBuX1dIUndIUm4zUXZrWFpkNkVlM3VRNzNvZThPVDFxYlFaazVkY3kwRXhweE0?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "title": "Tigray Caretaker Administration Says Federal Authorities Will Lead Welkait, Humera Returns - Zegabi",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Zegabi",
-              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BUGFaQVhCc3RSSHpWVXdNckJDLWdkN3MycVhVSXlWUDIyU0xpLXZRVWdYRlZBSFNBYzdsckxyb2M1R1FmeWdCZUpET2tWRDA?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Tigrayan forces clash with army in Irob and return to north-western Tigray, ACLED says - Howl.Link",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Howl.Link",
-              "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sYVk5WjZTd3pFTW9ETUtkNWpiZkhqWjhLZ2NOQ3N4NlRRVE9TYm1IMkVTTmR6QjFfbE1F?oc=5"
             }
           ]
         }
