@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-19T22:13:13.737616+00:00",
+  "generated_at": "2026-12-20T01:00:45.026527+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 564,
+    "recent_event_records": 538,
     "regions_with_located_evidence": 7,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 564,
-    "duplicate_records_ignored": 45,
+    "reported_records": 538,
+    "duplicate_records_ignored": 40,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
     {
       "name": "Continued localized conflict and shifting control",
-      "weight": 44,
+      "weight": 43,
       "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
     },
     {
@@ -27,18 +27,18 @@
     },
     {
       "name": "Relative stabilization or a temporary pause",
-      "weight": 13,
+      "weight": 14,
       "rationale": "A pause remains plausible, but recent reports alone cannot establish a durable ceasefire or political settlement."
     }
   ],
   "regions": [
     {
       "region": "Addis Ababa",
-      "risk_index": 52,
+      "risk_index": 46,
       "level": "GUARDED",
       "uncertainty": 55,
       "event_count": 9,
-      "weighted_signal": 1.39,
+      "weighted_signal": 1.17,
       "control_change_signal": 0,
       "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -79,11 +79,11 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 15,
+      "risk_index": 13,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 8,
-      "weighted_signal": 0.75,
+      "weighted_signal": 0.63,
       "control_change_signal": 0,
       "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -124,11 +124,11 @@
     },
     {
       "region": "Southern Tigray",
-      "risk_index": 11,
+      "risk_index": 9,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.42,
+      "weighted_signal": 0.36,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -173,11 +173,11 @@
     },
     {
       "region": "Western Tigray",
-      "risk_index": 10,
+      "risk_index": 8,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 4,
-      "weighted_signal": 0.54,
+      "weighted_signal": 0.45,
       "control_change_signal": 0,
       "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -217,12 +217,61 @@
       ]
     },
     {
-      "region": "Eritrea",
+      "region": "Amhara",
       "risk_index": 5,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.37,
+      "weighted_signal": 0.3,
+      "control_change_signal": 0,
+      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-20",
+          "title": "Akobo Minerals raises Ethiopian Segele gold resource by 51% to 104,200 ounces as Q3 output rises 67% y/y - IntelliNews",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "IntelliNews",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmFMN1ZJY3kxRlZueURKUnlNdVBla1hoOHMyZDNvZmN3M0hYaHJlOGZlNllhanhEajJfQlZ4bkxJRzdmeWtoeG80MkN6LVpwdHdWZTdUclhKR2pmU0E3S0JxQ0tEMXY2SF9GeGpuSDJfdmREek9RbEVWbWxyMS1ONjZzMTdSVTF1U2NHTVFfcHFObE11TlpHbU1PS3VTWTEwLVpMMS1FRDJpLTQ1U2hmNS1VQjB0aWRjWUtVXzFYOHVKaTR0RTl4WTVB?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Ethiopia hunger: FEWS NET warns of emergency in Tigray, Amhara and Afar as Sekota maize price hits a record - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RckVqYnZYd25HdTJzY1plMzNmcUsyNFZDalRkS1lyUzE3MVllRUpTNE1uRjl6Zk1ZbkZLZ1NfM3hEZGNOd2c?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "title": "#Video_News:-  EPRP calls for urgent humanitarian response in #Tigray, #Wag_Hemra, North #Gondar, says lives must not be sacrificed for political calculations\n\nwatch - Facebook",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Facebook",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWWVFN3BFLVZEWjItNmNDUHdjUEFkb1ZLV19KM01NNzZjMmJveDZOVTdmdWJwUURBTkk1dTV4RUZOWTN0U3RQUTA3amxoODVBVmpzWUliNFVOR3VuV0FMSC1JajNiQUJQN2tvamt3MXJVQjYtblR0Sm1IOUhZWWhYcUJ2WHJIQTVwb3RPM2xUVW1tY3c0RlFsOWlVcy0ybW5sSlJhU2YzVG8zLUlqNVBubnhqOG5KdmJTazBpd1VzVVd4akNUSkVRdzhDZ2tvRDRWYXR5NDFGdXBEb0lKS19VMA?oc=5"
+            },
+            {
+              "outlet": "Facebook",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZS1zMjdNaDMwd3llcFlEU0FBVTdpRXdLU2RPNExtOG05MGlKXzQ3dUVqSmhjaURTenhfZy1FOEFZZEdvR2NVVm9JX1h1NFMyaDI5Z3pzQlFyUzdLRjVaTDNZZDZjbm9JVFY1NVp4eExFNHNseEp1WTI2NWRLMTY0MzRISEJsUkkwNDBVY2Rvc0pLTDhkRWxYMndUNmU1bXozNlVnaFhDWV91LVoyNWRFd2ZwSW9aZlM4Q2VpVlRuV1o3eFItRWh0NEJIYmtqZUw4aVl4ZXdad2EwcmZHQ1djOQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Eritrea",
+      "risk_index": 4,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 5,
+      "weighted_signal": 0.31,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -262,61 +311,12 @@
       ]
     },
     {
-      "region": "Amhara",
-      "risk_index": 3,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 4,
-      "weighted_signal": 0.15,
-      "control_change_signal": 0,
-      "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-13",
-          "title": "Ethiopia hunger: FEWS NET warns of emergency in Tigray, Amhara and Afar as Sekota maize price hits a record - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RckVqYnZYd25HdTJzY1plMzNmcUsyNFZDalRkS1lyUzE3MVllRUpTNE1uRjl6Zk1ZbkZLZ1NfM3hEZGNOd2c?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "title": "#Video_News:-  EPRP calls for urgent humanitarian response in #Tigray, #Wag_Hemra, North #Gondar, says lives must not be sacrificed for political calculations\n\nwatch - Facebook",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Facebook",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWWVFN3BFLVZEWjItNmNDUHdjUEFkb1ZLV19KM01NNzZjMmJveDZOVTdmdWJwUURBTkk1dTV4RUZOWTN0U3RQUTA3amxoODVBVmpzWUliNFVOR3VuV0FMSC1JajNiQUJQN2tvamt3MXJVQjYtblR0Sm1IOUhZWWhYcUJ2WHJIQTVwb3RPM2xUVW1tY3c0RlFsOWlVcy0ybW5sSlJhU2YzVG8zLUlqNVBubnhqOG5KdmJTazBpd1VzVVd4akNUSkVRdzhDZ2tvRDRWYXR5NDFGdXBEb0lKS19VMA?oc=5"
-            },
-            {
-              "outlet": "Facebook",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZS1zMjdNaDMwd3llcFlEU0FBVTdpRXdLU2RPNExtOG05MGlKXzQ3dUVqSmhjaURTenhfZy1FOEFZZEdvR2NVVm9JX1h1NFMyaDI5Z3pzQlFyUzdLRjVaTDNZZDZjbm9JVFY1NVp4eExFNHNseEp1WTI2NWRLMTY0MzRISEJsUkkwNDBVY2Rvc0pLTDhkRWxYMndUNmU1bXozNlVnaFhDWV91LVoyNWRFd2ZwSW9aZlM4Q2VpVlRuV1o3eFItRWh0NEJIYmtqZUw4aVl4ZXdad2EwcmZHQ1djOQ?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "title": "News: Su-27 fighter jet among military equipment damaged in weekend drone strike on Ethiopia’s Bahir Dar air base - Addis Standard",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Addis Standard",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOU5pUkprdUtGR0phdU85QklFOW5ORUdLNGZiY3Z2Y3A5RGJEYkg2VlBMUWdkLTRXcmpVX0xDRHdVSEVraG0tUGk4UUwxemZ5dk1OVUtOSG15dnpNWl95VGFKQlhEeUNUaU1lR0Q5eG0zVVdRY3JnTlR0cnhXbE1yc2xrc1RZa1VQdUd4dVF0cWhTSDctcE11ZDVyYXkyS0Zta21CbTlCYVFtOHpvNHc5ekppUmUzWWFmV1dtcHVmaVJuNWtqWE9ZeExYbGlfdw?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "region": "Northwestern Tigray",
       "risk_index": 2,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 2,
-      "weighted_signal": 0.05,
+      "weighted_signal": 0.04,
       "control_change_signal": 0,
       "explanation": "2 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [

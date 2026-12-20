@@ -5984,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 19 Dec 2026 21:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-20T01:00:44.816830+00:00"
  },
  {
   "title": "Akobo Minerals raises Ethiopian Segele gold resource by 51% to 104,200 ounces as Q3 output rises 67% y/y - IntelliNews",
@@ -5995,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 18 Dec 2026 16:05:25 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-20T01:00:44.816830+00:00"
  }
 ]
