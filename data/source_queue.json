@@ -5948,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 19 Dec 2026 22:38:09 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-20T13:23:17.068319+00:00"
  },
  {
   "title": "Implementation of maternal and perinatal death surveillance and response in post-conflict Tigray, Northern Ethiopia: a descriptive cross-sectional study - Nature",
@@ -5959,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 20 Dec 2026 08:20:40 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-20T13:23:17.068319+00:00"
  },
  {
   "title": "Amhara: Abagore barashinja TPLF kubasambanya ku ngufu - bwiza.com",
@@ -5970,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 20 Dec 2026 05:10:08 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-20T13:23:17.068319+00:00"
  },
  {
   "title": "Recognition of exemplary female teachers – Eritrea Ministry Of Information - Eritrea Ministry Of Information",
@@ -5981,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 19 Dec 2026 16:10:43 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-20T13:23:17.068319+00:00"
  },
  {
   "title": "UNICEF’s Ethiopia child emergency appeal 69 percent unfunded as conflict and drought deepen needs - Ethiopian Business Review",
@@ -5992,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 20 Dec 2026 01:44:25 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-20T13:23:17.068319+00:00"
  }
 ]
