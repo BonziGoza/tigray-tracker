@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:09:58.148530+00:00",
+  "generated_at": "2026-12-21T08:58:40.376856+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
@@ -11,7 +11,7 @@
     "control_change_records": 1,
     "contested_or_early_records": 0,
     "reported_records": 533,
-    "duplicate_records_ignored": 40,
+    "duplicate_records_ignored": 41,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
