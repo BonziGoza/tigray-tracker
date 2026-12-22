@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T19:00:55.689283+00:00",
+  "generated_at": "2026-12-22T01:29:14.507228+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 543,
+    "recent_event_records": 536,
     "regions_with_located_evidence": 7,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 543,
-    "duplicate_records_ignored": 41,
+    "reported_records": 536,
+    "duplicate_records_ignored": 40,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
@@ -34,11 +34,11 @@
   "regions": [
     {
       "region": "Addis Ababa",
-      "risk_index": 40,
-      "level": "GUARDED",
+      "risk_index": 35,
+      "level": "WATCH",
       "uncertainty": 55,
       "event_count": 9,
-      "weighted_signal": 0.98,
+      "weighted_signal": 0.83,
       "control_change_signal": 0,
       "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -79,11 +79,11 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 11,
+      "risk_index": 9,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 8,
-      "weighted_signal": 0.53,
+      "weighted_signal": 0.45,
       "control_change_signal": 0,
       "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -124,11 +124,11 @@
     },
     {
       "region": "Western Tigray",
-      "risk_index": 9,
+      "risk_index": 8,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.52,
+      "weighted_signal": 0.44,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -169,11 +169,11 @@
     },
     {
       "region": "Southern Tigray",
-      "risk_index": 8,
+      "risk_index": 7,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.3,
+      "weighted_signal": 0.25,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -217,57 +217,12 @@
       ]
     },
     {
-      "region": "Eritrea",
-      "risk_index": 4,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 5,
-      "weighted_signal": 0.26,
-      "control_change_signal": 0,
-      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-19",
-          "title": "Ethiopia Shuts Embassy in Asmara, Expels Ten Eritrean Diplomats - UG Diplomat",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "UG Diplomat",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEkyS2c1Tm5wZ3IzT0FPSmt5SUpRTVFCZG9KQi1YS1NxdWpibnEzWWlUNGZZR3hadDNybi1GdlNPeXVHdkVZbFc4ckEya2d1eENmNDFXYkpNeHViT1ZsTDVfY2oxYW9KWVVrMVV0c0ZHQk9RNGNvbFBaNnVzUnMzOHdIQS14M3RRZ2xPczVkSXk0b2pWRHdiN3Bn?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Why is the UK blocking visitor visas for Eritreans?",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "aljazeera.com",
-              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "title": "Eritrea UK visa ban: Asmara threatens reciprocal measures as BBC sources describe conscription roundups - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80SGp6ZTNwZ1BSNHhteXJuRF9WWDlEdkFlTlZqNUsxQUZfRk5aRXAtd2UzLWdoZFo0Y2FMSWp3Nm5ybDlYUWc?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "region": "Amhara",
       "risk_index": 4,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.25,
+      "weighted_signal": 0.21,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -311,12 +266,57 @@
       ]
     },
     {
+      "region": "Eritrea",
+      "risk_index": 3,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 5,
+      "weighted_signal": 0.22,
+      "control_change_signal": 0,
+      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-19",
+          "title": "Ethiopia Shuts Embassy in Asmara, Expels Ten Eritrean Diplomats - UG Diplomat",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "UG Diplomat",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEkyS2c1Tm5wZ3IzT0FPSmt5SUpRTVFCZG9KQi1YS1NxdWpibnEzWWlUNGZZR3hadDNybi1GdlNPeXVHdkVZbFc4ckEya2d1eENmNDFXYkpNeHViT1ZsTDVfY2oxYW9KWVVrMVV0c0ZHQk9RNGNvbFBaNnVzUnMzOHdIQS14M3RRZ2xPczVkSXk0b2pWRHdiN3Bn?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Why is the UK blocking visitor visas for Eritreans?",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "aljazeera.com",
+              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Eritrea UK visa ban: Asmara threatens reciprocal measures as BBC sources describe conscription roundups - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80SGp6ZTNwZ1BSNHhteXJuRF9WWDlEdkFlTlZqNUsxQUZfRk5aRXAtd2UzLWdoZFo0Y2FMSWp3Nm5ybDlYUWc?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "region": "Northwestern Tigray",
-      "risk_index": 2,
+      "risk_index": 1,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 2,
-      "weighted_signal": 0.04,
+      "weighted_signal": 0.03,
       "control_change_signal": 0,
       "explanation": "2 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
