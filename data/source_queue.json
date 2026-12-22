@@ -5972,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Tue, 22 Dec 2026 17:00:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-22T22:00:19.295501+00:00"
  },
  {
   "title": "Sudan and Ethiopia: Is another war looming across the Horn of Africa, as tensions rise across borders? - DW.com",
@@ -5983,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Tue, 22 Dec 2026 17:06:39 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-22T22:00:19.295501+00:00"
  },
  {
   "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
@@ -5994,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Tue, 22 Dec 2026 21:19:02 +0000",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-22T22:00:19.295501+00:00"
  }
 ]
