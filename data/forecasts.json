@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T22:00:19.434028+00:00",
+  "generated_at": "2026-12-23T02:24:40.045002+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 562,
+    "recent_event_records": 529,
     "regions_with_located_evidence": 7,
     "control_change_records": 1,
     "contested_or_early_records": 0,
-    "reported_records": 562,
+    "reported_records": 529,
     "duplicate_records_ignored": 40,
     "overall_evidence_uncertainty": 55
   },
@@ -34,11 +34,11 @@
   "regions": [
     {
       "region": "Addis Ababa",
-      "risk_index": 35,
+      "risk_index": 31,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 9,
-      "weighted_signal": 0.83,
+      "weighted_signal": 0.69,
       "control_change_signal": 0,
       "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -79,13 +79,13 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 12,
+      "risk_index": 10,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 9,
-      "weighted_signal": 0.62,
+      "event_count": 7,
+      "weighted_signal": 0.51,
       "control_change_signal": 0,
-      "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "7 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-22",
@@ -124,11 +124,11 @@
     },
     {
       "region": "Western Tigray",
-      "risk_index": 8,
+      "risk_index": 6,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.44,
+      "weighted_signal": 0.37,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -169,11 +169,11 @@
     },
     {
       "region": "Southern Tigray",
-      "risk_index": 7,
+      "risk_index": 6,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.25,
+      "weighted_signal": 0.21,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -218,13 +218,13 @@
     },
     {
       "region": "Eritrea",
-      "risk_index": 6,
+      "risk_index": 5,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 6,
-      "weighted_signal": 0.42,
+      "event_count": 5,
+      "weighted_signal": 0.35,
       "control_change_signal": 0,
-      "explanation": "6 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-22",
@@ -263,13 +263,13 @@
     },
     {
       "region": "Amhara",
-      "risk_index": 4,
+      "risk_index": 3,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 5,
-      "weighted_signal": 0.21,
+      "event_count": 4,
+      "weighted_signal": 0.18,
       "control_change_signal": 0,
-      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-20",
