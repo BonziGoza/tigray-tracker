@@ -5960,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 23 Dec 2026 17:26:06 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-23T22:59:55.620452+00:00"
  },
  {
   "title": "Sudanese army closes 265-km border stretch with Ethiopia, deploys reinforcements amid escalating regional tensions - Addis Standard",
@@ -5971,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 23 Dec 2026 14:59:19 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-23T22:59:55.620452+00:00"
  },
  {
   "title": "Seven People, Including a Toddler, Die of Starvation in Eastern Tigray’s Atsbi District - Zegabi",
@@ -5982,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 23 Dec 2026 14:52:22 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-23T22:59:55.620452+00:00"
  },
  {
   "title": "Ethiopia and Eritrea war fears grow amid Asmara mobilization and fake missile images - Mereja",
@@ -5993,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 23 Dec 2026 21:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-23T22:59:55.620452+00:00"
  }
 ]

@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T17:21:49.868965+00:00",
+  "generated_at": "2026-12-23T22:59:55.784061+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 543,
-    "regions_with_located_evidence": 7,
+    "recent_event_records": 547,
+    "regions_with_located_evidence": 8,
     "control_change_records": 2,
     "contested_or_early_records": 0,
-    "reported_records": 543,
+    "reported_records": 547,
     "duplicate_records_ignored": 40,
     "overall_evidence_uncertainty": 55
   },
@@ -72,6 +72,51 @@
             {
               "outlet": "موقع مسبار",
               "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVGJnbHV5TWd1QkgtNUpxQU9OWmpiaXVDQUJIajhydnZ5YVJVdUI3d25VYTZTMEpWM1hCUWZ1bHlmQTktLS0zTXZqa3JYWnVhUTRHNUhNTXlDM3REUHN4UC03SDhtTTdhX1h6VnJPYWcyYjBoajU0enBPak9DQ3huZnlSVjRMRUMtX1RxTVVBa3hWNktsYjdQQUVBdmNoSl80UUk1WWN1VDY2Z3ZjbHEwWWRuMTBMRG5laW5RMVlpbDZFdk9ZWHpoYUcwQ21paWs?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Eritrea",
+      "risk_index": 26,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 6,
+      "weighted_signal": 0.78,
+      "control_change_signal": 0,
+      "explanation": "6 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-23",
+          "title": "Ethiopia and Eritrea war fears grow amid Asmara mobilization and fake missile images - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE56aUlzNnNkV1dTU0lYS1d0RE5WMlZkMncxemxvOXhmdFB1NF9iTzc0ekRFeWM5U3pscHVFWUE4UUpxVUNwQnc?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "title": "Ethiopia–Eritrea: Why is Asmara preparing for a war Abiy says he does not want? - The Africa Report",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "The Africa Report",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWFQUlFfak0xTmdOZkgzNlZLMm5BaFdBLWFHTVRZbEtKOUxONWFZbUhpamlXVllkZm1aMHV4enJWcjlYczlaRF9HTl9vSFFDcDkyR3BZbGQzWUpuanpuUEtrTG1HS2Jyb0Z6SjZ3d3lUd1NEdmZKSlBXUno0SHI2eUNzdnNoTU1QVzlzaDJtMk52ejdqd1VBN0gxVUFsYjIyM2xjd3lTMnNkb2QxYkc5dVg1MVQwWE5T?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "title": "Ethiopia Shuts Embassy in Asmara, Expels Ten Eritrean Diplomats - UG Diplomat",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "UG Diplomat",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEkyS2c1Tm5wZ3IzT0FPSmt5SUpRTVFCZG9KQi1YS1NxdWpibnEzWWlUNGZZR3hadDNybi1GdlNPeXVHdkVZbFc4ckEya2d1eENmNDFXYkpNeHViT1ZsTDVfY2oxYW9KWVVrMVV0c0ZHQk9RNGNvbFBaNnVzUnMzOHdIQS14M3RRZ2xPczVkSXk0b2pWRHdiN3Bn?oc=5"
             }
           ]
         }
@@ -217,51 +262,6 @@
       ]
     },
     {
-      "region": "Eritrea",
-      "risk_index": 5,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 5,
-      "weighted_signal": 0.35,
-      "control_change_signal": 0,
-      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-22",
-          "title": "Ethiopia–Eritrea: Why is Asmara preparing for a war Abiy says he does not want? - The Africa Report",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "The Africa Report",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWFQUlFfak0xTmdOZkgzNlZLMm5BaFdBLWFHTVRZbEtKOUxONWFZbUhpamlXVllkZm1aMHV4enJWcjlYczlaRF9HTl9vSFFDcDkyR3BZbGQzWUpuanpuUEtrTG1HS2Jyb0Z6SjZ3d3lUd1NEdmZKSlBXUno0SHI2eUNzdnNoTU1QVzlzaDJtMk52ejdqd1VBN0gxVUFsYjIyM2xjd3lTMnNkb2QxYkc5dVg1MVQwWE5T?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "title": "Ethiopia Shuts Embassy in Asmara, Expels Ten Eritrean Diplomats - UG Diplomat",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "UG Diplomat",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEkyS2c1Tm5wZ3IzT0FPSmt5SUpRTVFCZG9KQi1YS1NxdWpibnEzWWlUNGZZR3hadDNybi1GdlNPeXVHdkVZbFc4ckEya2d1eENmNDFXYkpNeHViT1ZsTDVfY2oxYW9KWVVrMVV0c0ZHQk9RNGNvbFBaNnVzUnMzOHdIQS14M3RRZ2xPczVkSXk0b2pWRHdiN3Bn?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Why is the UK blocking visitor visas for Eritreans?",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "aljazeera.com",
-              "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "region": "Amhara",
       "risk_index": 3,
       "level": "WATCH",
@@ -305,6 +305,29 @@
             {
               "outlet": "Facebook",
               "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZS1zMjdNaDMwd3llcFlEU0FBVTdpRXdLU2RPNExtOG05MGlKXzQ3dUVqSmhjaURTenhfZy1FOEFZZEdvR2NVVm9JX1h1NFMyaDI5Z3pzQlFyUzdLRjVaTDNZZDZjbm9JVFY1NVp4eExFNHNseEp1WTI2NWRLMTY0MzRISEJsUkkwNDBVY2Rvc0pLTDhkRWxYMndUNmU1bXozNlVnaFhDWV91LVoyNWRFd2ZwSW9aZlM4Q2VpVlRuV1o3eFItRWh0NEJIYmtqZUw4aVl4ZXdad2EwcmZHQ1djOQ?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region": "Eastern Tigray",
+      "risk_index": 3,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 1,
+      "weighted_signal": 0.17,
+      "control_change_signal": 0,
+      "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-23",
+          "title": "Seven People, Including a Toddler, Die of Starvation in Eastern Tigray’s Atsbi District - Zegabi",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Zegabi",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGRktieDVGZ185WjY0UFVRT204TC15dEVXaURRMkMzaVM1V1FKcWR0aHRrWUhoRGJIYUhmSTdTUVRhaGdCMDcwQV9iY1pUZw?oc=5"
             }
           ]
         }

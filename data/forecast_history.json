@@ -4706,7 +4706,7 @@
   },
   {
     "date": "2026-12-23",
-    "generated_at": "2026-12-23T17:21:49.868965+00:00",
+    "generated_at": "2026-12-23T22:59:55.784061+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
@@ -4732,6 +4732,11 @@
         "level": "WATCH"
       },
       {
+        "region": "Eritrea",
+        "risk_index": 26,
+        "level": "WATCH"
+      },
+      {
         "region": "Central Tigray",
         "risk_index": 10,
         "level": "WATCH"
@@ -4747,12 +4752,12 @@
         "level": "WATCH"
       },
       {
-        "region": "Eritrea",
-        "risk_index": 5,
+        "region": "Amhara",
+        "risk_index": 3,
         "level": "WATCH"
       },
       {
-        "region": "Amhara",
+        "region": "Eastern Tigray",
         "risk_index": 3,
         "level": "WATCH"
       },
