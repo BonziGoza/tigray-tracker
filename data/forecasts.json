@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-24T11:31:47.507152+00:00",
+  "generated_at": "2026-12-24T18:47:21.624112+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 536,
+    "recent_event_records": 544,
     "regions_with_located_evidence": 8,
     "control_change_records": 2,
     "contested_or_early_records": 0,
-    "reported_records": 536,
-    "duplicate_records_ignored": 40,
+    "reported_records": 544,
+    "duplicate_records_ignored": 41,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
     {
       "name": "Continued localized conflict and shifting control",
-      "weight": 42,
+      "weight": 43,
       "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
     },
     {
       "name": "Wider cross-border escalation",
-      "weight": 44,
+      "weight": 43,
       "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
     },
     {
@@ -34,14 +34,25 @@
   "regions": [
     {
       "region": "Addis Ababa",
-      "risk_index": 26,
+      "risk_index": 29,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 8,
-      "weighted_signal": 0.58,
+      "event_count": 9,
+      "weighted_signal": 0.86,
       "control_change_signal": 0,
-      "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
+        {
+          "date": "2026-12-24",
+          "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "aljazeera.com",
+              "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss"
+            }
+          ]
+        },
         {
           "date": "2026-12-16",
           "title": "How is Sudan’s war testing regional alliances?",
@@ -63,15 +74,49 @@
               "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "region": "Amhara",
+      "risk_index": 26,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 4,
+      "weighted_signal": 0.64,
+      "control_change_signal": 0,
+      "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
         {
-          "date": "2026-12-17",
-          "title": "U.S. Lobbying Firms Between Addis Ababa and Tigray: Who Is Behind the Battle for Influence in Washington? - موقع مسبار",
+          "date": "2026-12-24",
+          "title": "Exclusive: Sudanese drone strikes target Ethiopian military positions in Amhara region’s west Gondar, local official says - Addis Standard",
           "grade": "REPORTED",
           "sources": [
             {
-              "outlet": "موقع مسبار",
-              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVGJnbHV5TWd1QkgtNUpxQU9OWmpiaXVDQUJIajhydnZ5YVJVdUI3d25VYTZTMEpWM1hCUWZ1bHlmQTktLS0zTXZqa3JYWnVhUTRHNUhNTXlDM3REUHN4UC03SDhtTTdhX1h6VnJPYWcyYjBoajU0enBPak9DQ3huZnlSVjRMRUMtX1RxTVVBa3hWNktsYjdQQUVBdmNoSl80UUk1WWN1VDY2Z3ZjbHEwWWRuMTBMRG5laW5RMVlpbDZFdk9ZWHpoYUcwQ21paWs?oc=5"
+              "outlet": "Addis Standard",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR1NYVndVd1o0OE5KN1Z6Ny1DMkRHZUszY3VnazFVRUY2VjFpUjBnazV6RHh3ejhac2o2c0NaXzhBb0JKSzRCTUVYMnVMOWtER2JycUIwN1VIOTdxM1FSeGxQYy1DV213cXVRaE5Xajh6c21tSzJjOTZYd21KWFB3a3c5bTdVemduYUZ3OHpZMXpFaXd1SHZjZ1FHbFpIMVRHRGwxYk4wQTAzTkNOVzZ5bkVuSUZlRmxjbjdwQWR4YmJaSG5CVzc2UzRnU2dqYjNwNnFoalBwd1BJUWFRaHc?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "title": "Akobo Minerals raises Ethiopian Segele gold resource by 51% to 104,200 ounces as Q3 output rises 67% y/y - IntelliNews",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "IntelliNews",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmFMN1ZJY3kxRlZueURKUnlNdVBla1hoOHMyZDNvZmN3M0hYaHJlOGZlNllhanhEajJfQlZ4bkxJRzdmeWtoeG80MkN6LVpwdHdWZTdUclhKR2pmU0E3S0JxQ0tEMXY2SF9GeGpuSDJfdmREek9RbEVWbWxyMS1ONjZzMTdSVTF1U2NHTVFfcHFObE11TlpHbU1PS3VTWTEwLVpMMS1FRDJpLTQ1U2hmNS1VQjB0aWRjWUtVXzFYOHVKaTR0RTl4WTVB?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Ethiopia hunger: FEWS NET warns of emergency in Tigray, Amhara and Afar as Sekota maize price hits a record - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RckVqYnZYd25HdTJzY1plMzNmcUsyNFZDalRkS1lyUzE3MVllRUpTNE1uRjl6Zk1ZbkZLZ1NfM3hEZGNOd2c?oc=5"
             }
           ]
         }
@@ -124,14 +169,25 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 8,
+      "risk_index": 11,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 7,
-      "weighted_signal": 0.43,
+      "event_count": 8,
+      "weighted_signal": 0.6,
       "control_change_signal": 0,
-      "explanation": "7 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
+        {
+          "date": "2026-12-24",
+          "title": "Mekelle 70 Enderta vs Homosha Shenga live score, H2H and lineups - Sofascore",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Sofascore",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTNpV3BMRUwxUDJCNHZLVV9IUW1sTGMxbUFtOWowRzR5ZHoxOFVfam12U1d6V1Nyb2FPMjFCOUhCMHlaZ1RzQU9ucHk1QjkzZnZhbnR6SDlvbVZMaFA5Tm5ZZW4xS1VFU3lOYmpMMDllSElJY1BNbjhsYVhLMldLd2FpeHh1WXFXMlNaNQ?oc=5"
+            }
+          ]
+        },
         {
           "date": "2026-12-22",
           "title": "Guzo Adwa walkers marching along a dusty road in Nebelet, Tigray - Mereja",
@@ -151,17 +207,6 @@
             {
               "outlet": "https://kulu-media.com/",
               "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB3eVU0YjRRVmJ0cmtGam5RYWMxT2FTUlVrbUt3WERvYWJwYXZpWlM2VEV6TXZMUFRWU0paTzFrSUxLYU5JaFF2U0dsWkJxa3RQU3pTTjVtMjRxa29RXzN2aFdMdk0?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "title": "U.S. Ambassador Ervin J. Massinga Visits Mekelle for Talks on Peace, Aid Transition, and Displaced Returns - Borkena",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Borkena",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcS1BYWY1dXFTeUF6aHFMM3JQSFRRN1pqZjJyLVBEQkROenNudzVVcjU4MjdQR1VTZHltUWtqU1ZjbUhHdkF4YVdBVUxVQzh0Tzd0VE5MNk92cDQxclFXYlZJMWs2VF95QmlZXzY3VXF0elk4djVqX2MwcnJOY1JidWJhdDJDTjZUWWlCS3FIN2hZcjVfaDNWRnRtV3ZpS3ZZU3B1Si1IVVV2MFN4bXZXYlRYWm83cHhHWWlmSmdQNTQ?oc=5"
             }
           ]
         }
@@ -279,55 +324,6 @@
             {
               "outlet": "Zegabi",
               "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ESWxMS1I0R3RaTWdkdHEwWmxYWUk5NmRSRmtRSXpvSjBCcksza3F2YVNFUGloTEItSERNOUFFVVNQTmVuMWh0NGN4RVBTMWs?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Amhara",
-      "risk_index": 2,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 3,
-      "weighted_signal": 0.14,
-      "control_change_signal": 0,
-      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-20",
-          "title": "Akobo Minerals raises Ethiopian Segele gold resource by 51% to 104,200 ounces as Q3 output rises 67% y/y - IntelliNews",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "IntelliNews",
-              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmFMN1ZJY3kxRlZueURKUnlNdVBla1hoOHMyZDNvZmN3M0hYaHJlOGZlNllhanhEajJfQlZ4bkxJRzdmeWtoeG80MkN6LVpwdHdWZTdUclhKR2pmU0E3S0JxQ0tEMXY2SF9GeGpuSDJfdmREek9RbEVWbWxyMS1ONjZzMTdSVTF1U2NHTVFfcHFObE11TlpHbU1PS3VTWTEwLVpMMS1FRDJpLTQ1U2hmNS1VQjB0aWRjWUtVXzFYOHVKaTR0RTl4WTVB?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "title": "Ethiopia hunger: FEWS NET warns of emergency in Tigray, Amhara and Afar as Sekota maize price hits a record - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RckVqYnZYd25HdTJzY1plMzNmcUsyNFZDalRkS1lyUzE3MVllRUpTNE1uRjl6Zk1ZbkZLZ1NfM3hEZGNOd2c?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "title": "#Video_News:-  EPRP calls for urgent humanitarian response in #Tigray, #Wag_Hemra, North #Gondar, says lives must not be sacrificed for political calculations\n\nwatch - Facebook",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Facebook",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWWVFN3BFLVZEWjItNmNDUHdjUEFkb1ZLV19KM01NNzZjMmJveDZOVTdmdWJwUURBTkk1dTV4RUZOWTN0U3RQUTA3amxoODVBVmpzWUliNFVOR3VuV0FMSC1JajNiQUJQN2tvamt3MXJVQjYtblR0Sm1IOUhZWWhYcUJ2WHJIQTVwb3RPM2xUVW1tY3c0RlFsOWlVcy0ybW5sSlJhU2YzVG8zLUlqNVBubnhqOG5KdmJTazBpd1VzVVd4akNUSkVRdzhDZ2tvRDRWYXR5NDFGdXBEb0lKS19VMA?oc=5"
-            },
-            {
-              "outlet": "Facebook",
-              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZS1zMjdNaDMwd3llcFlEU0FBVTdpRXdLU2RPNExtOG05MGlKXzQ3dUVqSmhjaURTenhfZy1FOEFZZEdvR2NVVm9JX1h1NFMyaDI5Z3pzQlFyUzdLRjVaTDNZZDZjbm9JVFY1NVp4eExFNHNseEp1WTI2NWRLMTY0MzRISEJsUkkwNDBVY2Rvc0pLTDhkRWxYMndUNmU1bXozNlVnaFhDWV91LVoyNWRFd2ZwSW9aZlM4Q2VpVlRuV1o3eFItRWh0NEJIYmtqZUw4aVl4ZXdad2EwcmZHQ1djOQ?oc=5"
             }
           ]
         }
