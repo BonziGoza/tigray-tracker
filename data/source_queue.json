@@ -5960,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 23 Dec 2026 23:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-24T03:18:45.241391+00:00"
  },
  {
   "title": "Seven People, Including a Toddler, Die of Starvation in Eastern Tigray’s Atsbi District - Zegabi",
@@ -5971,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 23 Dec 2026 14:52:22 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-24T03:18:45.241391+00:00"
  },
  {
   "title": "Prime Minister Abiy Ahmed (PhD) describes the Afar Region as “The Land of Countless Blessings” - አዲስ ሚዲያ ኔትወርክ",
@@ -5982,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 23 Dec 2026 08:45:01 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-24T03:18:45.241391+00:00"
  },
  {
   "title": "Ethiopia in the Next World Order: Player or Pawn? - Borkena",
@@ -5993,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 24 Dec 2026 02:43:46 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-24T03:18:45.241391+00:00"
  }
 ]
