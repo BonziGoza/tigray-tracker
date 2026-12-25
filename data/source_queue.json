@@ -5948,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 23 Dec 2026 21:31:20 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-25T06:05:57.452389+00:00"
  },
  {
   "title": "Ethiopia rejects Somalia’s request to take sides in internal conflict, ex-diplomat says - Somali Guardian",
@@ -5959,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 24 Dec 2026 15:54:35 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-25T06:05:57.452389+00:00"
  },
  {
   "title": "Mekelle Lifts Nighttime Car Curfew as Fighting and Drone Strikes Persist Across Northern Ethiopia - Borkena",
@@ -5970,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 25 Dec 2026 03:41:34 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-25T06:05:57.452389+00:00"
  },
  {
   "title": "Ethiopia drought: government sets aside 5.7bn birr for 2.9mn - DNE Africa",
@@ -5981,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 25 Dec 2026 04:12:42 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-25T06:05:57.452389+00:00"
  },
  {
   "title": "Ethiopian Radical Politics: From Revolutionary Internationalism to Narrow Ethnic Nationalism - Borkena",
@@ -5992,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 25 Dec 2026 03:40:56 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-25T06:05:57.452389+00:00"
  }
 ]
