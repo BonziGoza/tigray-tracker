@@ -5936,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 00:31:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T05:57:28.622730+00:00"
  },
  {
   "title": "Drought, Repeated Burning of Crops Push Ethiopian Farmers Toward Hunger - Borkena",
@@ -5947,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 03:18:37 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T05:57:28.622730+00:00"
  },
  {
   "title": "Tigray accuses WFP of cutting food aid to over 70,000 refugees in eastern Sudan - The Eastleigh Voice",
@@ -5958,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 03:58:21 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T05:57:28.622730+00:00"
  },
  {
   "title": "Fano / Amhara Fano National Movement (AFNM) - Global Security.org",
@@ -5969,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 24 Dec 2026 08:00:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T05:57:28.622730+00:00"
  },
  {
   "title": "The Price of Restraint and the Cost of Provocation on the Ethiopia-Sudan Frontier - horn review",
@@ -5980,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 05:05:04 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T05:57:28.622730+00:00"
  },
  {
   "title": "Tigray accuses WFP of cutting food aid to over 70,000 refugees in eastern Sudan - The Eastleigh Voice",
@@ -5991,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 03:58:21 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T05:57:28.622730+00:00"
  }
 ]

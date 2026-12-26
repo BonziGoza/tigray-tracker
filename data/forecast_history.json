@@ -4898,12 +4898,12 @@
   },
   {
     "date": "2026-12-26",
-    "generated_at": "2026-12-26T00:03:08.477696+00:00",
+    "generated_at": "2026-12-26T05:57:28.832014+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
         "name": "Continued localized conflict and shifting control",
-        "weight": 43,
+        "weight": 44,
         "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
       },
       {
@@ -4913,7 +4913,7 @@
       },
       {
         "name": "Relative stabilization or a temporary pause",
-        "weight": 14,
+        "weight": 13,
         "rationale": "A pause remains plausible, but recent reports alone cannot establish a durable ceasefire or political settlement."
       }
     ],
