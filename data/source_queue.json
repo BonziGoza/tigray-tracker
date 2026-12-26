@@ -5984,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 12:58:45 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T21:53:27.370198+00:00"
  },
  {
   "title": "Ethiopia Voices Concern Over Border Fighting, Rejects Claims Linking It to Sudan’s RSF - Borkena",
@@ -5995,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 19:37:39 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T21:53:27.370198+00:00"
  }
 ]
