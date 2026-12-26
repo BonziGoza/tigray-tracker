@@ -4898,7 +4898,7 @@
   },
   {
     "date": "2026-12-26",
-    "generated_at": "2026-12-26T05:57:28.832014+00:00",
+    "generated_at": "2026-12-26T13:10:00.029700+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
@@ -4920,8 +4920,8 @@
     "regions": [
       {
         "region": "Addis Ababa",
-        "risk_index": 39,
-        "level": "GUARDED"
+        "risk_index": 66,
+        "level": "ELEVATED"
       },
       {
         "region": "Central Tigray",
