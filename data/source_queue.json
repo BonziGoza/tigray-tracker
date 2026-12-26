@@ -5912,7 +5912,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 25 Dec 2026 14:36:06 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T18:07:22.490363+00:00"
  },
  {
   "title": "Three dead as Sudan army says RSF attacked from Ethiopia - AOL.co.uk",
@@ -5923,7 +5924,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 25 Dec 2026 14:03:30 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T18:07:22.490363+00:00"
  },
  {
   "title": "TPLF Urges WFP to Restore Reported Suspended Food Aid to Tigrayan Refugees in Sudan - Mereja",
@@ -5934,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 17:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T18:07:22.490363+00:00"
  },
  {
   "title": "Tigray Parties Warn of Insecurity and Drought as Election Board Seeks 2.7 Billion Birr - Zegabi",
@@ -5945,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 14:47:16 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T18:07:22.490363+00:00"
  },
  {
   "title": "Ethiopia Demands Sudanese Army Cease Support for Armed Groups Operating Against It - Yemen Online",
@@ -5956,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 14:07:53 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T18:07:22.490363+00:00"
  },
  {
   "title": "Renaissance Capital Africa enters Ethiopia as Pragma secures investment banking licence - IntelliNews",
@@ -5967,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 09:48:53 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T18:07:22.490363+00:00"
  },
  {
   "title": "Why Ethiopia’s ‘New’ Constitution Feels Like a Betrayal - Ethiopia Insight",
@@ -5978,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 12:50:23 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T18:07:22.490363+00:00"
  },
  {
   "title": "Ethiopia calls Sudan border conflict alarming, denies attacks came from its territory - Internazionale",
@@ -5989,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 07:58:42 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-26T18:07:22.490363+00:00"
  }
 ]
