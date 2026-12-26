@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T19:52:31.428060+00:00",
+  "generated_at": "2026-12-26T00:03:08.477696+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 552,
+    "recent_event_records": 532,
     "regions_with_located_evidence": 8,
     "control_change_records": 2,
     "contested_or_early_records": 0,
-    "reported_records": 552,
-    "duplicate_records_ignored": 39,
+    "reported_records": 532,
+    "duplicate_records_ignored": 37,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
@@ -34,11 +34,11 @@
   "regions": [
     {
       "region": "Addis Ababa",
-      "risk_index": 44,
+      "risk_index": 39,
       "level": "GUARDED",
       "uncertainty": 55,
       "event_count": 8,
-      "weighted_signal": 1.23,
+      "weighted_signal": 1.03,
       "control_change_signal": 0,
       "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -79,11 +79,11 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 30,
+      "risk_index": 26,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 9,
-      "weighted_signal": 0.97,
+      "weighted_signal": 0.82,
       "control_change_signal": 0,
       "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -124,11 +124,11 @@
     },
     {
       "region": "Amhara",
-      "risk_index": 23,
+      "risk_index": 20,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 4,
-      "weighted_signal": 0.54,
+      "weighted_signal": 0.46,
       "control_change_signal": 0,
       "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -169,11 +169,11 @@
     },
     {
       "region": "Eritrea",
-      "risk_index": 19,
+      "risk_index": 16,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 6,
-      "weighted_signal": 0.55,
+      "weighted_signal": 0.47,
       "control_change_signal": 0,
       "explanation": "6 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -214,11 +214,11 @@
     },
     {
       "region": "Western Tigray",
-      "risk_index": 5,
+      "risk_index": 4,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 4,
-      "weighted_signal": 0.26,
+      "weighted_signal": 0.22,
       "control_change_signal": 0,
       "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -259,11 +259,11 @@
     },
     {
       "region": "Southern Tigray",
-      "risk_index": 4,
+      "risk_index": 3,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.15,
+      "weighted_signal": 0.13,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -312,7 +312,7 @@
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 1,
-      "weighted_signal": 0.15,
+      "weighted_signal": 0.12,
       "control_change_signal": 0,
       "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -334,10 +334,10 @@
       "risk_index": 1,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 2,
-      "weighted_signal": 0.02,
+      "event_count": 1,
+      "weighted_signal": 0.01,
       "control_change_signal": 0,
-      "explanation": "2 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-05",
@@ -347,17 +347,6 @@
             {
               "outlet": "Mereja",
               "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1WclVyZnFhb2s1ZF8yRzZLRUhNZXlXRjJ3THBPUWR0bFk0Y1RpWVAxQV8zZEhTRUJKNmo2TlFBT0dKQmt2eXc?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-04",
-          "title": "Shire killings: Tigray police say suspect blamed accomplices in one killing, missing girl’s bloodstained clothes found - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00eFBpUWMtTnNTdnRBR0FBUThNdjhOUHV3eGtnSk1vRF9iam1FQ0s5cHM5T1AxWjIwc0lVTUYwZ2pqYXh1b0E?oc=5"
             }
           ]
         }
