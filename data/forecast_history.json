@@ -4962,17 +4962,17 @@
   },
   {
     "date": "2026-12-27",
-    "generated_at": "2026-12-27T08:52:27.199455+00:00",
+    "generated_at": "2026-12-27T16:13:51.808284+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
         "name": "Continued localized conflict and shifting control",
-        "weight": 45,
+        "weight": 44,
         "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
       },
       {
         "name": "Wider cross-border escalation",
-        "weight": 42,
+        "weight": 43,
         "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
       },
       {
