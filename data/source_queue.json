@@ -5912,7 +5912,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 08:02:06 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T08:52:27.017130+00:00"
  },
  {
   "title": "The Unfinished Conversation: Reading Ethiopia at the Threshold of 2027 - Borkena",
@@ -5923,7 +5924,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 02:38:01 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T08:52:27.017130+00:00"
  },
  {
   "title": "Meteorological Institute to add 207 weather stations to strengthen early warnings - CapitalEthiopia",
@@ -5934,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 22:00:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T08:52:27.017130+00:00"
  },
  {
   "title": "Ethiopia Calls Situation on Border With Sudan \"Alarming\" - Borkena",
@@ -5945,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 02:38:44 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T08:52:27.017130+00:00"
  },
  {
   "title": "Three dead as Sudan army says RSF attacked from Ethiopia - AOL.ca",
@@ -5956,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 25 Dec 2026 14:03:30 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T08:52:27.017130+00:00"
  },
  {
   "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
@@ -5967,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 08:23:42 +0000",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T08:52:27.017130+00:00"
  },
  {
   "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
@@ -5978,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 02:30:37 +0000",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T08:52:27.017130+00:00"
  },
  {
   "title": "Getachew Reda Urges Cairo to Drop Proxy Tactics, Embrace Direct Engagement - Ethiopian Broadcasting Corporation",
@@ -5989,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 00:26:39 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T08:52:27.017130+00:00"
  }
 ]

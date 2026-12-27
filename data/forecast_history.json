@@ -4962,12 +4962,12 @@
   },
   {
     "date": "2026-12-27",
-    "generated_at": "2026-12-27T01:32:52.288570+00:00",
+    "generated_at": "2026-12-27T08:52:27.199455+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
         "name": "Continued localized conflict and shifting control",
-        "weight": 44,
+        "weight": 45,
         "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
       },
       {
@@ -4977,15 +4977,15 @@
       },
       {
         "name": "Relative stabilization or a temporary pause",
-        "weight": 14,
+        "weight": 13,
         "rationale": "A pause remains plausible, but recent reports alone cannot establish a durable ceasefire or political settlement."
       }
     ],
     "regions": [
       {
         "region": "Addis Ababa",
-        "risk_index": 59,
-        "level": "GUARDED"
+        "risk_index": 70,
+        "level": "ELEVATED"
       },
       {
         "region": "Central Tigray",
