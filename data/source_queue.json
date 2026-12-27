@@ -5948,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 26 Dec 2026 21:41:55 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T20:42:34.603136+00:00"
  },
  {
   "title": "Nearly 300 TPLF Militants Surrender in Tekeze - Ethiopian Broadcasting Corporation",
@@ -5959,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 08:07:54 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T20:42:34.603136+00:00"
  },
  {
   "title": "Dylan Page, aka \"News Daddy,\" Is Showing the World the Real Ethiopia! - Ethiopian Broadcasting Corporation",
@@ -5970,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 09:53:47 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T20:42:34.603136+00:00"
  },
  {
   "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
@@ -5981,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 19:27:35 +0000",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T20:42:34.603136+00:00"
  },
  {
   "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
@@ -5992,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 18:04:36 +0000",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-27T20:42:34.603136+00:00"
  }
 ]
