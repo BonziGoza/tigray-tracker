@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T01:09:25.005425+00:00",
+  "generated_at": "2026-12-28T08:10:31.651836+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 544,
+    "recent_event_records": 550,
     "regions_with_located_evidence": 7,
     "control_change_records": 2,
     "contested_or_early_records": 0,
-    "reported_records": 544,
+    "reported_records": 550,
     "duplicate_records_ignored": 37,
     "overall_evidence_uncertainty": 55
   },
@@ -79,13 +79,13 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 19,
+      "risk_index": 21,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 8,
-      "weighted_signal": 0.58,
+      "event_count": 9,
+      "weighted_signal": 0.75,
       "control_change_signal": 0,
-      "explanation": "8 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-25",
@@ -99,6 +99,17 @@
           ]
         },
         {
+          "date": "2026-12-28",
+          "title": "Ver Mekelle 70 Enderta vs. Homosha Shenga Online en Vivo | DAZN US - DAZN",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "DAZN",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQekZRTXl0QmJTb2RZR2txeFFQQUlJcjJmMzZweTlpcTZVbkVVeVlSd0laR1Y3QjRrZWlIOTNvYTZXUmJfRXkyU00yM0V2b0U2dEtadnVwWGpUX1MzN1ZYZFhhLVI2aUdtOGd0Rk5tWnFXRDhndVlFRUx0VDFEMm1sb1BnNFEzaG1VTy0yaw?oc=5"
+            }
+          ]
+        },
+        {
           "date": "2026-12-24",
           "title": "Mekelle 70 Enderta vs Homosha Shenga live score, H2H and lineups - Sofascore",
           "grade": "REPORTED",
@@ -106,17 +117,6 @@
             {
               "outlet": "Sofascore",
               "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTNpV3BMRUwxUDJCNHZLVV9IUW1sTGMxbUFtOWowRzR5ZHoxOFVfam12U1d6V1Nyb2FPMjFCOUhCMHlaZ1RzQU9ucHk1QjkzZnZhbnR6SDlvbVZMaFA5Tm5ZZW4xS1VFU3lOYmpMMDllSElJY1BNbjhsYVhLMldLd2FpeHh1WXFXMlNaNQ?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "title": "Guzo Adwa walkers marching along a dusty road in Nebelet, Tigray - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE50WWVJbzdXU3hfcFpUaUQyNHBzaHpSSmxvN2J6bUtVVklDRm1oTnYzdXJiN01KY1I2ZjJSamRJSHh2ZTA?oc=5"
             }
           ]
         }

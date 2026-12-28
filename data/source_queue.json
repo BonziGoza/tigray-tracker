@@ -5936,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 05:50:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-28T08:10:31.472897+00:00"
  },
  {
   "title": "Sudan-Ethiopia Border Clashes Raise Fears of a Wider Regional Conflict - IndraStra Global",
@@ -5947,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 15:26:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-28T08:10:31.472897+00:00"
  },
  {
   "title": "Abiy Ahmed, William Ruto among Africa’s 13 most influential public office figures in 2026 - Eye Radio",
@@ -5958,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 13:19:07 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-28T08:10:31.472897+00:00"
  },
  {
   "title": "EU: ETHIOPIA'S ASSURANCE MUST BE UPHELD, ALL CROSS-BORDER SUPPORT MUST... | TikTok - Howl.link",
@@ -5969,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sun, 27 Dec 2026 19:45:05 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-28T08:10:31.472897+00:00"
  },
  {
   "title": "Sudan recalls ambassador to Ethiopia amid border escalation - The Arab Weekly",
@@ -5980,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 28 Dec 2026 07:10:08 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-28T08:10:31.472897+00:00"
  },
  {
   "title": "Sudan and Ethiopia edge towards a war neither can afford - Garowe Online",
@@ -5991,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Mon, 28 Dec 2026 06:20:49 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-28T08:10:31.472897+00:00"
  }
 ]
