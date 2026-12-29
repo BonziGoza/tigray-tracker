@@ -1,47 +1,58 @@
 {
-  "generated_at": "2026-12-28T19:05:15.250591+00:00",
+  "generated_at": "2026-12-29T02:26:31.884955+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 561,
+    "recent_event_records": 538,
     "regions_with_located_evidence": 7,
     "control_change_records": 2,
     "contested_or_early_records": 0,
-    "reported_records": 561,
-    "duplicate_records_ignored": 37,
+    "reported_records": 538,
+    "duplicate_records_ignored": 38,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
     {
       "name": "Continued localized conflict and shifting control",
-      "weight": 45,
+      "weight": 44,
       "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
     },
     {
       "name": "Wider cross-border escalation",
-      "weight": 43,
+      "weight": 42,
       "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
     },
     {
       "name": "Relative stabilization or a temporary pause",
-      "weight": 12,
+      "weight": 14,
       "rationale": "A pause remains plausible, but recent reports alone cannot establish a durable ceasefire or political settlement."
     }
   ],
   "regions": [
     {
       "region": "Addis Ababa",
-      "risk_index": 63,
-      "level": "GUARDED",
+      "risk_index": 68,
+      "level": "ELEVATED",
       "uncertainty": 55,
-      "event_count": 11,
-      "weighted_signal": 1.9,
+      "event_count": 12,
+      "weighted_signal": 2.11,
       "control_change_signal": 0,
-      "explanation": "11 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "12 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
+        {
+          "date": "2026-12-29",
+          "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "aljazeera.com",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss"
+            }
+          ]
+        },
         {
           "date": "2026-12-27",
           "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
@@ -63,27 +74,16 @@
               "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
             }
           ]
-        },
-        {
-          "date": "2026-12-26",
-          "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "aljazeera.com",
-              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
-            }
-          ]
         }
       ]
     },
     {
       "region": "Central Tigray",
-      "risk_index": 21,
+      "risk_index": 18,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 9,
-      "weighted_signal": 0.75,
+      "weighted_signal": 0.63,
       "control_change_signal": 0,
       "explanation": "9 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -124,11 +124,11 @@
     },
     {
       "region": "Amhara",
-      "risk_index": 14,
+      "risk_index": 12,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 4,
-      "weighted_signal": 0.32,
+      "weighted_signal": 0.27,
       "control_change_signal": 0,
       "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -169,11 +169,11 @@
     },
     {
       "region": "Eritrea",
-      "risk_index": 12,
+      "risk_index": 10,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 6,
-      "weighted_signal": 0.33,
+      "weighted_signal": 0.28,
       "control_change_signal": 0,
       "explanation": "6 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -214,13 +214,13 @@
     },
     {
       "region": "Western Tigray",
-      "risk_index": 3,
+      "risk_index": 2,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 4,
-      "weighted_signal": 0.15,
+      "event_count": 3,
+      "weighted_signal": 0.12,
       "control_change_signal": 0,
-      "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-18",
@@ -263,7 +263,7 @@
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.09,
+      "weighted_signal": 0.08,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -312,7 +312,7 @@
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 1,
-      "weighted_signal": 0.09,
+      "weighted_signal": 0.07,
       "control_change_signal": 0,
       "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
