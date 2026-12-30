@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-30T07:57:07.238344+00:00",
+  "generated_at": "2026-12-30T16:09:36.172240+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 563,
+    "recent_event_records": 587,
     "regions_with_located_evidence": 7,
     "control_change_records": 2,
     "contested_or_early_records": 0,
-    "reported_records": 563,
-    "duplicate_records_ignored": 38,
+    "reported_records": 587,
+    "duplicate_records_ignored": 40,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
     {
       "name": "Continued localized conflict and shifting control",
-      "weight": 46,
+      "weight": 47,
       "rationale": "Recent clash, strike, and control-change reporting supports continued instability as a plausible scenario; this does not predict a specific operation or outcome."
     },
     {
       "name": "Wider cross-border escalation",
-      "weight": 41,
+      "weight": 40,
       "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
     },
     {
@@ -79,14 +79,25 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 18,
+      "risk_index": 22,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 10,
-      "weighted_signal": 0.7,
+      "event_count": 12,
+      "weighted_signal": 1.12,
       "control_change_signal": 0,
-      "explanation": "10 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "12 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
+        {
+          "date": "2026-12-30",
+          "title": "Ethiopia’s Oromo celebrate Irreecha and call for peace as federal forces enter Mekelle - GhanaWeb",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "GhanaWeb",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOEpsVXlpaVRfVjAtWnRpSU93T0J0R2pEdVZXbHl6cDl1Q2I0eHNaNzZMWXJyNDcwSHZTV0Rwa21MMkNmZTJiRXBQYXN4RmFMVHRNbjctaVdSZ1EwWUROTGFZNlY0VEZjMllxTmc2YlFqVm5zYWpTeE1rNlNwbzNGeTZnVFJDMHRfZzMwQl9HVWp3Q2lqM3FvR0dLNExELTc3Z0MwRzdGd1JiSUpHdWpUbm9ERUdXSUhNSmZ2V2RCaGlkQklnY1UwVkNBUklwYXhkQmFxZHo4Wk55QjBHbDJxMnlVRVE?oc=5"
+            }
+          ]
+        },
         {
           "date": "2026-12-25",
           "title": "Mekelle Lifts Nighttime Car Curfew as Fighting and Drone Strikes Persist Across Northern Ethiopia - Borkena",
@@ -106,17 +117,6 @@
             {
               "outlet": "Sofascore",
               "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc2xKSEttaHRXc2NWUnJuaUdJSGpWN2lrXzVPZC1EX0FzNTRzbHpIZHhsbm9jd0NvaE1rbjV6UjN0S3hkWkdGRkEyYzFXdTQtcmdaRy1jS3FZZkNLTzQ4cUhLWk91Q1dxU3ZHZXc4UFpGb1BVLUNaMDFfRnpZMDYweWRfUnJseGdBaTFlOQ?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-28",
-          "title": "Ver Mekelle 70 Enderta vs. Homosha Shenga Online en Vivo | DAZN US - DAZN",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "DAZN",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQekZRTXl0QmJTb2RZR2txeFFQQUlJcjJmMzZweTlpcTZVbkVVeVlSd0laR1Y3QjRrZWlIOTNvYTZXUmJfRXkyU00yM0V2b0U2dEtadnVwWGpUX1MzN1ZYZFhhLVI2aUdtOGd0Rk5tWnFXRDhndVlFRUx0VDFEMm1sb1BnNFEzaG1VTy0yaw?oc=5"
             }
           ]
         }
@@ -213,6 +213,51 @@
       ]
     },
     {
+      "region": "Western Tigray",
+      "risk_index": 6,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 4,
+      "weighted_signal": 0.46,
+      "control_change_signal": 0,
+      "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-30",
+          "title": "Fleeing Persecution, Facing Another Crisis: Sudan war puts Western Tigray refugees at risk again - Addis Standard",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Addis Standard",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3hhcFpDaVJjdW5lb2xROHhmWndFdXgzSHBkUXhJUjNHc2trbERPbGdyUy1yeERpZmY1T3hHdTlDRmNDSmU3cGdyTjhHUVpRVF9FMVhocWh2SU5VTTZ2dkxadU5wMnFTZXlVdHFaRXVjUVRibm53bU42MnQ1UnFMUjhlbWgyOVZIeXoteFNlUzRtOTJJNkVjSXBCdGYwaGQ0a2N2UzV1ZTZCSFU2c3Zwbmc4U2tmTnEyUjk5OExR?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "title": "TPLF accuses federal government of coercing displaced people to return to Western Tigray without security guarantees - Addis Standard",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Addis Standard",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVnk0RzNjcVZqYXJ3NEdFWGZCUENJbFhZUHljUUhQSno0ME9XSFVBZ0s4bWdIU2dMS1MtV0JaTmJIZXRxRWU3bXpmaGtMU1RLM3huWkxqUlM0STBHSldoTm1kRnRHUHFEZTlMZEpsZEo0WEhFUG9uSUdFUzNjVy1qYmhNN2RpcDVZYms2aFJIVlhpQ0JhcmVYTDYtWEN6TmI2ZExlNDJIZnpMc3pfNlBuX1dIUndIUm4zUXZrWFpkNkVlM3VRNzNvZThPVDFxYlFaazVkY3kwRXhweE0?oc=5"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "title": "Federal committee to lead Welkait and Humera returns, Tigray interim official says - Mereja",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Mereja",
+              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBOWWdFTlEtNThFUnYwdnhGMHVfX29Yd2dRempQN0tBT1BBeWlwYXM1NDlkQW04V1k4eFZBcE9aS1RrVW56eFE?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "region": "Southern Tigray",
       "risk_index": 2,
       "level": "WATCH",
@@ -256,51 +301,6 @@
             {
               "outlet": "allAfrica.com",
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51VDlCa1FsSWZaT0lnNTdTd2xkaWF2VndKTDJvYkphQ3UzMklFYmtkRFZZdzZTUTdMOGdzRWd0ZTlDbHVRUm5zUXdhdHdnQjBBMmM4aGZHUEVGd0k?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Western Tigray",
-      "risk_index": 1,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 3,
-      "weighted_signal": 0.1,
-      "control_change_signal": 0,
-      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-18",
-          "title": "TPLF accuses federal government of coercing displaced people to return to Western Tigray without security guarantees - Addis Standard",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Addis Standard",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVnk0RzNjcVZqYXJ3NEdFWGZCUENJbFhZUHljUUhQSno0ME9XSFVBZ0s4bWdIU2dMS1MtV0JaTmJIZXRxRWU3bXpmaGtMU1RLM3huWkxqUlM0STBHSldoTm1kRnRHUHFEZTlMZEpsZEo0WEhFUG9uSUdFUzNjVy1qYmhNN2RpcDVZYms2aFJIVlhpQ0JhcmVYTDYtWEN6TmI2ZExlNDJIZnpMc3pfNlBuX1dIUndIUm4zUXZrWFpkNkVlM3VRNzNvZThPVDFxYlFaazVkY3kwRXhweE0?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "title": "Federal committee to lead Welkait and Humera returns, Tigray interim official says - Mereja",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Mereja",
-              "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBOWWdFTlEtNThFUnYwdnhGMHVfX29Yd2dRempQN0tBT1BBeWlwYXM1NDlkQW04V1k4eFZBcE9aS1RrVW56eFE?oc=5"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "title": "Tigray Caretaker Administration Says Federal Authorities Will Lead Welkait, Humera Returns - Zegabi",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Zegabi",
-              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BUGFaQVhCc3RSSHpWVXdNckJDLWdkN3MycVhVSXlWUDIyU0xpLXZRVWdYRlZBSFNBYzdsckxyb2M1R1FmeWdCZUpET2tWRDA?oc=5"
             }
           ]
         }
