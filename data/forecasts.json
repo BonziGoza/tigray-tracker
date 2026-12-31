@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T22:08:21.773273+00:00",
+  "generated_at": "2026-12-31T02:45:41.064324+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 598,
+    "recent_event_records": 566,
     "regions_with_located_evidence": 7,
     "control_change_records": 2,
     "contested_or_early_records": 0,
-    "reported_records": 598,
-    "duplicate_records_ignored": 40,
+    "reported_records": 566,
+    "duplicate_records_ignored": 38,
     "overall_evidence_uncertainty": 55
   },
   "scenarios": [
@@ -34,11 +34,11 @@
   "regions": [
     {
       "region": "Addis Ababa",
-      "risk_index": 77,
+      "risk_index": 71,
       "level": "ELEVATED",
       "uncertainty": 55,
       "event_count": 15,
-      "weighted_signal": 2.82,
+      "weighted_signal": 2.37,
       "control_change_signal": 0,
       "explanation": "15 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -79,11 +79,11 @@
     },
     {
       "region": "Central Tigray",
-      "risk_index": 22,
+      "risk_index": 19,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 12,
-      "weighted_signal": 1.12,
+      "weighted_signal": 0.94,
       "control_change_signal": 0,
       "explanation": "12 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -124,13 +124,13 @@
     },
     {
       "region": "Amhara",
-      "risk_index": 10,
+      "risk_index": 9,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 4,
-      "weighted_signal": 0.23,
+      "event_count": 3,
+      "weighted_signal": 0.18,
       "control_change_signal": 0,
-      "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "3 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-24",
@@ -169,13 +169,13 @@
     },
     {
       "region": "Eritrea",
-      "risk_index": 8,
+      "risk_index": 7,
       "level": "WATCH",
       "uncertainty": 55,
-      "event_count": 6,
-      "weighted_signal": 0.23,
+      "event_count": 5,
+      "weighted_signal": 0.19,
       "control_change_signal": 0,
-      "explanation": "6 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2026-12-23",
@@ -214,11 +214,11 @@
     },
     {
       "region": "Western Tigray",
-      "risk_index": 6,
+      "risk_index": 5,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 4,
-      "weighted_signal": 0.46,
+      "weighted_signal": 0.38,
       "control_change_signal": 0,
       "explanation": "4 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -258,12 +258,35 @@
       ]
     },
     {
+      "region": "Eastern Tigray",
+      "risk_index": 1,
+      "level": "WATCH",
+      "uncertainty": 55,
+      "event_count": 1,
+      "weighted_signal": 0.05,
+      "control_change_signal": 0,
+      "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "examples": [
+        {
+          "date": "2026-12-24",
+          "title": "Seven People, Including a Toddler, Die of Starvation in Eastern Tigray’s Atsbi District - Zegabi",
+          "grade": "REPORTED",
+          "sources": [
+            {
+              "outlet": "Zegabi",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ESWxMS1I0R3RaTWdkdHEwWmxYWUk5NmRSRmtRSXpvSjBCcksza3F2YVNFUGloTEItSERNOUFFVVNQTmVuMWh0NGN4RVBTMWs?oc=5"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "region": "Southern Tigray",
-      "risk_index": 2,
+      "risk_index": 1,
       "level": "WATCH",
       "uncertainty": 55,
       "event_count": 5,
-      "weighted_signal": 0.06,
+      "weighted_signal": 0.05,
       "control_change_signal": 0,
       "explanation": "5 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
@@ -301,29 +324,6 @@
             {
               "outlet": "allAfrica.com",
               "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51VDlCa1FsSWZaT0lnNTdTd2xkaWF2VndKTDJvYkphQ3UzMklFYmtkRFZZdzZTUTdMOGdzRWd0ZTlDbHVRUm5zUXdhdHdnQjBBMmM4aGZHUEVGd0k?oc=5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "region": "Eastern Tigray",
-      "risk_index": 1,
-      "level": "WATCH",
-      "uncertainty": 55,
-      "event_count": 1,
-      "weighted_signal": 0.06,
-      "control_change_signal": 0,
-      "explanation": "1 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
-      "examples": [
-        {
-          "date": "2026-12-24",
-          "title": "Seven People, Including a Toddler, Die of Starvation in Eastern Tigray’s Atsbi District - Zegabi",
-          "grade": "REPORTED",
-          "sources": [
-            {
-              "outlet": "Zegabi",
-              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ESWxMS1I0R3RaTWdkdHEwWmxYWUk5NmRSRmtRSXpvSjBCcksza3F2YVNFUGloTEItSERNOUFFVVNQTmVuMWh0NGN4RVBTMWs?oc=5"
             }
           ]
         }

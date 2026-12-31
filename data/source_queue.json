@@ -5972,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 30 Dec 2026 21:01:50 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-31T02:45:40.844526+00:00"
  },
  {
   "title": "Drought and Conflict Push Tigray Families to Severe Food Shortages, Seven Hunger Deaths Reported in Atsbi - Borkena",
@@ -5983,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 31 Dec 2026 02:23:06 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-31T02:45:40.844526+00:00"
  },
  {
   "title": "Ethiopia Faults UK Statement on Sudan for Ignoring Civilian Deaths, Border Security Concerns - Fana Media Corporation S.C",
@@ -5994,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Wed, 30 Dec 2026 20:21:51 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2026-12-31T02:45:40.844526+00:00"
  }
 ]
