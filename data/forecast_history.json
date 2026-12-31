@@ -5198,7 +5198,7 @@
   },
   {
     "date": "2026-12-31",
-    "generated_at": "2026-12-31T11:00:46.628679+00:00",
+    "generated_at": "2026-12-31T18:48:59.568714+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
@@ -5208,12 +5208,12 @@
       },
       {
         "name": "Wider cross-border escalation",
-        "weight": 40,
+        "weight": 41,
         "rationale": "Cross-border and diplomatic signals appear in recent reporting. Claims can be disputed and do not establish intent."
       },
       {
         "name": "Relative stabilization or a temporary pause",
-        "weight": 12,
+        "weight": 11,
         "rationale": "A pause remains plausible, but recent reports alone cannot establish a durable ceasefire or political settlement."
       }
     ],
