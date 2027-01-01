@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T17:28:43.679049+00:00",
+  "generated_at": "2027-01-01T23:42:02.463839+00:00",
   "horizon_days": 7,
   "lookback_days": 21,
   "method": "experimental_heuristic_v1",
   "status": "EXPERIMENTAL — NOT CALIBRATED",
   "disclaimer": "Relative scenario weights and regional indicators, not validated probabilities, predictions of specific territorial outcomes, or operational intelligence. Coverage gaps, censorship, access restrictions, duplicated reports, and disputed claims can distort the signal. No event is inferred from an absent report.",
   "summary": {
-    "recent_event_records": 600,
+    "recent_event_records": 605,
     "regions_with_located_evidence": 7,
     "control_change_records": 2,
     "contested_or_early_records": 0,
-    "reported_records": 600,
+    "reported_records": 605,
     "duplicate_records_ignored": 41,
     "overall_evidence_uncertainty": 55
   },
@@ -34,13 +34,13 @@
   "regions": [
     {
       "region": "Addis Ababa",
-      "risk_index": 80,
+      "risk_index": 85,
       "level": "ELEVATED",
       "uncertainty": 55,
-      "event_count": 16,
-      "weighted_signal": 3.02,
+      "event_count": 17,
+      "weighted_signal": 3.54,
       "control_change_signal": 0,
-      "explanation": "16 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
+      "explanation": "17 recent event records weighted by recency, event type, existing evidence grade, and article credibility. 0 records are claim/developing-grade; source uncertainty is material.",
       "examples": [
         {
           "date": "2027-01-01",
@@ -65,13 +65,13 @@
           ]
         },
         {
-          "date": "2026-12-29",
-          "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+          "date": "2027-01-01",
+          "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
           "grade": "REPORTED",
           "sources": [
             {
               "outlet": "aljazeera.com",
-              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss"
+              "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss"
             }
           ]
         }
