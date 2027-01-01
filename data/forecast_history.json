@@ -5257,7 +5257,7 @@
   },
   {
     "date": "2027-01-01",
-    "generated_at": "2027-01-01T00:41:03.401076+00:00",
+    "generated_at": "2027-01-01T08:25:01.462941+00:00",
     "horizon_days": 7,
     "scenarios": [
       {
@@ -5279,7 +5279,7 @@
     "regions": [
       {
         "region": "Addis Ababa",
-        "risk_index": 65,
+        "risk_index": 74,
         "level": "ELEVATED"
       },
       {
