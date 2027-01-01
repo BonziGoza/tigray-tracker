@@ -5936,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 31 Dec 2026 01:21:26 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-01T00:41:03.203805+00:00"
  },
  {
   "title": "Ethiopia says Sudan shelling killed scores of civilians in border town - CNBC Africa",
@@ -5947,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 31 Dec 2026 19:59:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-01T00:41:03.203805+00:00"
  },
  {
   "title": "Ethiopia Drought Aid From UN Offers $10 Million for 250,000 People - Mereja",
@@ -5958,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 31 Dec 2026 21:30:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-01T00:41:03.203805+00:00"
  },
  {
   "title": "Ethiopia accuses Sudanese army of killing scores of civilians in border town - US Muslims",
@@ -5969,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 31 Dec 2026 11:29:05 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-01T00:41:03.203805+00:00"
  },
  {
   "title": "Ethiopia's FM Decries Double Standards Over Ethiopian Lives in Reactions to Sudan Conflict - ENA English",
@@ -5980,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 31 Dec 2026 17:10:45 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-01T00:41:03.203805+00:00"
  },
  {
   "title": "Volcanoes, Eruptions and Earthquakes in Ethiopia - Facts and Information - Volcano Discovery",
@@ -5991,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 31 Dec 2026 09:43:32 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-01T00:41:03.203805+00:00"
  }
 ]
