@@ -1,29 +1,5 @@
 [
  {
-  "title": "#Video_News :-Fires destroy farmers’ harvests across three Amhara region zones as parts of region face IPC Phase 4 hunger risk\n\nwatch - Facebook",
-  "outlet": "Facebook",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaDR4UTdnWU4yRlV1OEpnbDZydnFmb1B3Z2k2dDdPa2pWM21JbmhZNUJ6MWRQQTczTXk3UTh0UVVyMUJPT1JBWk5EbXRWSkVHX05fYXJfUTBlRlpZNlRHaFJqVGV5M0pUNzluZnlvTXNEd3pfMHhpakdqQ0QzWTRIck11V2RIRXB3ampId1kxUHlNRVA1UVNlQ2xPZ21OOUQ5alNqeUZkTi1makZYYjBFU2s5QmtBSnVqaGg2Z0tHbncxR0M4WVgyaUZPeThpYnRuWUlETDRzekMtU2FfWmQw?oc=5",
-  "summary": "#Video_News :-Fires destroy farmers’ harvests across three Amhara region zones as parts of region face IPC Phase 4 hunger risk\n\nwatch &nbsp;&nbsp; Facebook",
-  "source_type": "news",
-  "platform": "rss",
-  "author": "",
-  "published": "Tue, 15 Dec 2026 16:59:58 GMT",
-  "processed": true,
-  "processed_at": "2026-12-16T01:15:29.310772+00:00"
- },
- {
-  "title": "What is Ethiopia’s executive presidency? The amended constitution and April 2027 change explained - Mereja",
-  "outlet": "Mereja",
-  "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBILUxNTzBFaDFueXpwX1A0ZkZxek54NFhLNGZWSVBPYWtxRWItcG8yY1k3TTB6c0lnU2E3a0QyQ0YtNkZrMXc?oc=5",
-  "summary": "What is Ethiopia’s executive presidency? The amended constitution and April 2027 change explained &nbsp;&nbsp; Mereja",
-  "source_type": "news",
-  "platform": "rss",
-  "author": "",
-  "published": "Tue, 15 Dec 2026 17:30:00 GMT",
-  "processed": true,
-  "processed_at": "2026-12-16T01:15:29.310772+00:00"
- },
- {
   "title": "The RSF's Buildup in Western Ethiopia Puts the Horn of Africa on Edge - RANE Worldview",
   "outlet": "RANE Worldview",
   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWnpRTlB2andRU0JNeVVJalVTejRCRl8tY3R5a21nZEc4ckdCQ1FtYzEyOVBBREpDLXJHU19YTkl6Mm8yQ2JEdUMtTDVDZ3YwWHdYc2I0ejFMREJUbjU0U2N0S1RMXzRlN19hU1NaR1BLYWZEeWFIXzlqQmZCN2lwelpiTEpJTmlqQkh0b3ZFV1k3a2U4UVhUeDJDS0t5RmhCcFY5NFlzMnhyTC1McG5zVjR3UVBPU2prVWwyTXl6Y2pzeVJrRzRZdGN3eWVJdmttaUdZOXlzd04xOG0tUXZKQm9B?oc=5",
@@ -5998,5 +5974,27 @@
   "published": "Thu, 31 Dec 2026 09:43:32 GMT",
   "processed": true,
   "processed_at": "2027-01-01T00:41:03.203805+00:00"
+ },
+ {
+  "title": "Sudan denies killing civilians in shelling near Ethiopian border - Middle East Online",
+  "outlet": "Middle East Online",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdTlWWWpJd0pyeGdoR0ZqNkVTLXlpcW5kLUx0eWEyQkNOdm9Edzh5UHN5dWgwYkM4QXI2elF4ZHJza1JoODdBZVhQSWU5U3VFb1JRMFF4Sk03SUh2b3RvTDRGT1BLbEZldk9ZUnR6WUVnUXYwSmZUb0tqM1FIUVhqMG5fMWlzemxHenY3SVkyeXVaUlZDVFZOVVZycw?oc=5",
+  "summary": "Sudan denies killing civilians in shelling near Ethiopian border &nbsp;&nbsp; Middle East Online",
+  "source_type": "news",
+  "platform": "rss",
+  "author": "",
+  "published": "Fri, 01 Jan 2027 06:38:13 GMT",
+  "processed": false
+ },
+ {
+  "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+  "outlet": "aljazeera.com",
+  "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+  "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+  "source_type": "news",
+  "platform": "rss",
+  "author": "",
+  "published": "Fri, 01 Jan 2027 07:10:27 +0000",
+  "processed": false
  }
 ]
