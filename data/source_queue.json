@@ -5972,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 02 Jan 2027 08:26:32 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-02T14:32:44.192149+00:00"
  },
  {
   "title": "#Video_News :-Hemedti praises Ethiopia’s role in Sudan peace efforts, denies RSF presence in neighboring countries\n\nwatch - Facebook",
@@ -5983,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 02 Jan 2027 09:23:46 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-02T14:32:44.192149+00:00"
  },
  {
   "title": "Egypt, Ethiopia, and the Arab League: Where Somalia’s Diplomacy Stands in 2027 - FTL Somalia",
@@ -5994,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 02 Jan 2027 08:11:41 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-02T14:32:44.192149+00:00"
  }
 ]
