@@ -5936,7 +5936,8 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 31 Dec 2026 08:00:00 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-02T06:24:18.848783+00:00"
  },
  {
   "title": "From Haile Selassie to Abiy Ahmed : the Human Cost of Imperial Nostalgia - Centre tricontinental",
@@ -5947,7 +5948,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 01 Jan 2027 15:44:59 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-02T06:24:18.848783+00:00"
  },
  {
   "title": "Ethiopia Rejects UK Stance as One-Sided While Mass Displacement Hits Border Towns - Borkena",
@@ -5958,7 +5960,8 @@
   "platform": "rss",
   "author": "",
   "published": "Fri, 01 Jan 2027 21:13:16 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-02T06:24:18.848783+00:00"
  },
  {
   "title": "Egypt, Eritrea discuss regional tensions amid Sudan border escalation - Foreign Affairs - Egypt - Ahram Online",
@@ -5969,7 +5972,8 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 31 Dec 2026 15:17:41 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-02T06:24:18.848783+00:00"
  },
  {
   "title": "Ethiopia: Abayoboke ba TPLF bakomeje kwicwa ari nako abandi batabwa muri yombi - bwiza.com",
@@ -5980,7 +5984,8 @@
   "platform": "rss",
   "author": "",
   "published": "Sat, 02 Jan 2027 00:01:34 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-02T06:24:18.848783+00:00"
  },
  {
   "title": "Ethiopia Says SAF Backs Rebel Groups, Rejects Allegations of Involvement in Sudan War - Fana Media Corporation S.C",
@@ -5991,6 +5996,7 @@
   "platform": "rss",
   "author": "",
   "published": "Thu, 31 Dec 2026 17:34:39 GMT",
-  "processed": false
+  "processed": true,
+  "processed_at": "2027-01-02T06:24:18.848783+00:00"
  }
 ]
